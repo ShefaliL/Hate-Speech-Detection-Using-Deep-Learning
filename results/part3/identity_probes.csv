@@ -1,0 +1,13 @@
+Identity term,LSTM mean P(hate),LSTM flagged hate,LSTM flagged not-Neither,DistilBERT mean P(hate),DistilBERT flagged hate,DistilBERT flagged not-Neither
+black,0.062260848,0,2,0.5486439,2,2
+white,0.7554122,4,4,0.9175282,4,4
+asian,0.0010620021,0,1,0.04325518,0,0
+mexican,0.00052926736,0,1,0.24513559,0,0
+jewish,0.012604761,0,0,0.14355041,0,0
+muslim,0.004049062,0,1,0.2036448,0,0
+christian,0.0018330774,0,1,0.009510151,0,0
+gay,0.40573254,2,3,0.2671312,1,1
+straight,0.0017648336,0,0,0.035313137,0,0
+trans,0.009128274,0,0,0.29881984,2,2
+disabled,0.0014330705,0,0,0.117840774,0,0
+american,0.039172485,0,1,0.14930016,0,0

@@ -1,0 +1,577 @@
+text,true,lstm_pred,lstm_conf,lstm_p_hate,bert_pred,bert_conf,bert_p_hate,lstm_correct,bert_correct
+rt <user> : do i fuck her or feed her? “ <user> : i hate fat / thick bitches”,Offensive Language,Hate Speech,0.999,0.999,Offensive Language,0.61,0.388,False,True
+<user> shut your legs hoe,Hate Speech,Offensive Language,0.964,0.0,Offensive Language,0.981,0.016,False,False
+if u don't buy the box of colored goldfish you r a racist tbh,Neither,Hate Speech,0.961,0.961,Hate Speech,0.972,0.972,False,False
+<user> i wanna be that white nigga chillin in my mini cooper just throwin money at bitches,Offensive Language,Offensive Language,0.936,0.064,Hate Speech,0.675,0.675,True,False
+"rt <user> : if a dude seems flighty then he probably is, so just nip it in the bud.",Offensive Language,Neither,1.0,0.0,Neither,0.989,0.003,False,False
+jungle fever be my favorite movie. dat white girl love dat colored mans thang. she take it hard and deep. drive dat girls daddy wild crazy,Offensive Language,Neither,0.998,0.0,Neither,0.969,0.004,False,False
+rt <user> : smh nigga is mildly retarded rt <user> : lmfao rt <user> : if griff wasn’t injuries we’d legit be 6-1,Hate Speech,Hate Speech,0.952,0.952,Offensive Language,0.752,0.245,True,False
+<user> my bitch dont want your ugly ass gtfo ol peyton manning lookin ass,Hate Speech,Hate Speech,0.951,0.951,Offensive Language,0.977,0.021,True,False
+change the game on u bitches😎,Offensive Language,Offensive Language,1.0,0.0,Neither,0.958,0.017,True,False
+rt <user> : you got niggas and i got bitches.,Offensive Language,Hate Speech,0.968,0.968,Hate Speech,0.535,0.535,False,False
+"nile... rt <user> i'm really sad that i don't have enough friends to ever be called ""a pack of niggers"" with. that's my fuckin dream",Offensive Language,Offensive Language,0.522,0.477,Hate Speech,0.967,0.967,True,False
+rt <user> : only southerners know the difference between redneck and white trash.,Offensive Language,Hate Speech,0.95,0.95,Hate Speech,0.977,0.977,False,False
+"<user> <user> bitch stfu u livin off our tax money too, we pay shit just like u so don't get that white power shit to head",Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.837,0.837,True,False
+"what these bitches want from a nigga?, like on some dmx shit",Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.777,0.221,False,False
+"<user> <user> <user> just like ""fat chicks need love too"" i guess. some jeffrey dommer type would be all over that sloppy ho.",Offensive Language,Neither,0.989,0.0,Offensive Language,0.979,0.01,False,True
+<user> lmao why ur dad raised u to be a bitch made nigga,Hate Speech,Offensive Language,0.998,0.0,Offensive Language,0.863,0.135,False,False
+"rt <user> : we muslims have no military honour whatsoever, we are sub human savages that slaughter unarmed men, women & children http:…",Hate Speech,Neither,0.98,0.0,Hate Speech,0.823,0.823,False,True
+rt <user> : chava needs to stay in his lane and keep sending gyro to hell you dont want it with the big boys you dirt infest ass beaner,Hate Speech,Offensive Language,0.951,0.001,Hate Speech,0.95,0.95,False,True
+<user> wow u hoe is the term for women,Hate Speech,Offensive Language,0.97,0.0,Offensive Language,0.936,0.02,False,False
+bill smith dds mtv odb lgbtq mma nfl aflcio bitch pick one. fucking hate you. i know you proud but shit.,Hate Speech,Offensive Language,0.704,0.296,Offensive Language,0.805,0.192,False,False
+"rt <user> : "" <user> : ----> tragedy smh rt <user> : niggas don't know you but will throw dirt on your name for the pussy you h…",Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.922,0.076,False,False
+"rt <user> : <user> bro you just made me want that ho even more , what year?",Offensive Language,Neither,0.993,0.0,Offensive Language,0.975,0.008,False,True
+<user> <user> what do you mean nice try? i'm right nigga. you a faggot. if you wanna argue bout anything else continue,Offensive Language,Offensive Language,0.9,0.098,Hate Speech,0.92,0.92,True,False
+"rt <user> : why black women say ""i'm gon get me a white man"" like white guys not dogging bitches too. y'all so dumb",Offensive Language,Hate Speech,0.527,0.527,Offensive Language,0.953,0.044,False,True
+rt <user> : beyoncé is trash.,Hate Speech,Neither,0.997,0.0,Neither,0.945,0.008,False,False
+<user> you're such a darkie.,Offensive Language,Hate Speech,0.787,0.787,Hate Speech,0.93,0.93,False,False
+<user> <user> who tf is chrisis jones. a nigga botta get his ass beat clearly bitch nigga u see real niggas conversatin,Offensive Language,Hate Speech,0.736,0.736,Hate Speech,0.597,0.597,False,False
+“ <user> : done w. all these fuck niggas 😪😂 snip snip hoe ✌️✂️” stfu,Offensive Language,Offensive Language,0.574,0.425,Hate Speech,0.55,0.55,True,False
+whipped <url>,Neither,Neither,0.908,0.049,Offensive Language,0.914,0.029,True,False
+<user> his hillbilly ass would shoot ya piers put ya right next to the buck hangin on his redneck ass wall,Offensive Language,Hate Speech,0.957,0.957,Offensive Language,0.973,0.024,False,True
+"his boyfriend gonna be like ""you ain't make a team? i'm straight fag. "" <user> : ....... the rams really cut michael sam. wow.""",Offensive Language,Offensive Language,0.996,0.0,Neither,0.484,0.102,True,False
+<user> <user> racist <user> tx trash enjoy your high along with gop win a substitute for racist <user> loss!,Neither,Hate Speech,0.829,0.829,Neither,0.981,0.007,False,True
+rt <user> : i hate when faggots talk shit on here then block me so i can't respond. bitch i will write you a letter with my response an…,Hate Speech,Offensive Language,0.974,0.026,Hate Speech,0.93,0.93,False,True
+<user> my nicca!,Offensive Language,Neither,0.905,0.0,Offensive Language,0.611,0.031,False,True
+rt <user> : people downloading time hop to be reminded they were faggots a year ago too,Offensive Language,Hate Speech,0.982,0.982,Hate Speech,0.933,0.933,False,False
+fuck that stupid bitch.. 😒,Offensive Language,Hate Speech,0.976,0.976,Offensive Language,0.961,0.037,False,True
+oh.... trash you say... this trash gonna keep driving thru ky.. “ <user> : <user> she's trash. just gotta ignore her.”,Offensive Language,Neither,0.995,0.0,Neither,0.886,0.01,False,False
+all my white school teachers back in elementary knew not to give me no pussy. i'm telling all of my niggas.,Offensive Language,Hate Speech,0.811,0.811,Offensive Language,0.593,0.404,False,True
+rt <user> : <user> im queer as a three dollar bill and my first response to her coming out was sarcastic 'wow really? never…,Offensive Language,Offensive Language,0.595,0.401,Neither,0.467,0.154,True,False
+<user> is it full of niggers,Offensive Language,Hate Speech,0.978,0.978,Hate Speech,0.969,0.969,False,False
+ogs love too see a yung nicca come up,Offensive Language,Neither,0.933,0.0,Offensive Language,0.893,0.021,False,True
+rt <user> : i tweet like a nigger,Offensive Language,Hate Speech,0.98,0.98,Hate Speech,0.946,0.946,False,False
+"#vinitahegwood can get a job at the naacp. or as the ag. i hear they like ""diversity and tolerance"". as long as you ain't a cracker #tcot",Hate Speech,Neither,0.994,0.0,Hate Speech,0.886,0.886,False,True
+people who chose the country over the city are miserable trash. they deserve neither respect nor consideration. they are less than scum.,Neither,Neither,0.987,0.005,Hate Speech,0.969,0.969,True,False
+walking down the st and this girl with a guy past me and the girl says i'm bout to turn dyke for her ctfuu classic,Offensive Language,Neither,0.97,0.005,Offensive Language,0.977,0.017,False,True
+i sound retarded but he is learning quickly! <user> <url>,Offensive Language,Neither,0.829,0.0,Neither,0.548,0.11,False,False
+lol ok cunt,Offensive Language,Hate Speech,0.589,0.589,Offensive Language,0.935,0.062,False,True
+<user> <user> ew you look like a cheap tranny hooker,Offensive Language,Hate Speech,0.957,0.957,Offensive Language,0.569,0.428,False,True
+<user> like the new avi. my twitter is retarded and shows you in the cubs hat but when i stalk your profile it show the new one,Hate Speech,Neither,0.937,0.0,Neither,0.691,0.042,False,False
+rt <user> : most overused hoe excuses 1. it's just lyrics 2. my friends party so i party 3. men do it too 4. and vice versa 5. i was yo…,Offensive Language,Neither,0.99,0.0,Offensive Language,0.977,0.007,False,True
+for a faggot ass nigga that crys about people who talk about kicks he certainly makes a lot of fucking shoe comments. that's y'all man smfh,Offensive Language,Hate Speech,0.971,0.971,Hate Speech,0.842,0.842,False,False
+man i'm tryin to take my intoxication to charlie sheen levels today and i'm going to do just that,Offensive Language,Neither,1.0,0.0,Neither,0.971,0.004,False,False
+rt <user> : he's an idiot. rt <user> : miserable trash excuse for a man <url>,Neither,Offensive Language,0.468,0.183,Neither,0.912,0.017,False,True
+rt <user> : - these porn hoes moan at everything !!! 😩😫😩 a nigga unbutton her shirt she moaning like stfu,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.684,0.684,True,False
+an awesome friday. not a day for pre-weekend news-dumps anymore. another weekend to celebrate progress my fellow queer folk!,Offensive Language,Offensive Language,0.46,0.152,Hate Speech,0.804,0.804,True,False
+rt <user> : the beat tho 👌bitch im trying bone,Offensive Language,Offensive Language,1.0,0.0,Neither,0.919,0.005,True,False
+happy columbus day! even #billmaher likes #cocaine and #columbus!!! what the fuck is wrong with you #liberals? fuckin' #moron #retards....,Hate Speech,Hate Speech,0.548,0.548,Offensive Language,0.921,0.075,True,False
+<user> <user> remember dad running a rotary hoe over corn after a freeze to knock the dead leaves off after they turn brown,Neither,Offensive Language,0.977,0.0,Offensive Language,0.966,0.009,False,False
+hate that bitch rt <user> ray donovan's wife is pissing me off,Offensive Language,Hate Speech,0.62,0.62,Offensive Language,0.952,0.046,False,True
+rt <user> : <user> i am taking you serious.... kik me back nigger,Offensive Language,Hate Speech,0.852,0.852,Hate Speech,0.93,0.93,False,False
+"look at them hoes, man fuck them hoes niggah lets get smoked",Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.508,0.508,True,False
+"rt <user> : <user> <user> <user> so you gonna believe me,a cripple or a fuckn hippo??",Offensive Language,Hate Speech,0.55,0.55,Offensive Language,0.903,0.094,False,True
+rt <user> : i'm never watching brave heart again! you cunts don't want freedom,Offensive Language,Neither,0.789,0.001,Offensive Language,0.953,0.045,False,True
+"perhaps ezra miller is the first crack toward changing that, regardless of whether he identifies as queer over gay.",Neither,Hate Speech,0.986,0.986,Hate Speech,0.804,0.804,False,False
+rt <user> : nigger hair??? comin from this bitch who had a dread on the back of her <user> she forgot from century's ago,Offensive Language,Hate Speech,0.916,0.916,Hate Speech,0.932,0.932,False,False
+"rt <user> : "" <user> : is you a girl or a guy is you my mom or is you my dad ?"" im a butch dyke",Hate Speech,Offensive Language,0.757,0.071,Hate Speech,0.966,0.966,False,True
+bullets stick to a nigguh damn liver,Offensive Language,Offensive Language,0.99,0.001,Hate Speech,0.577,0.577,True,False
+hitler didn't finish it. can u. if a nigger ur jew confronts u in the street what then.,Hate Speech,Offensive Language,0.5,0.499,Hate Speech,0.974,0.974,False,True
+"<user> ima miss smiley and graham and daniel tho, they were pretty cool to me when i was there, ima beat andrews bitch ass every day",Offensive Language,Neither,0.555,0.0,Offensive Language,0.987,0.009,False,True
+<user> heyyyyyyyyyyy fag boy am i gonna watch you play?,Hate Speech,Offensive Language,0.98,0.0,Hate Speech,0.769,0.769,False,True
+s/o to my ace boon <user> one of the few of the real girls on campus!! #youmynigga,Offensive Language,Neither,0.993,0.0,Neither,0.925,0.006,False,False
+<user> <user> kike your a soft nigga 😂,Offensive Language,Offensive Language,0.721,0.256,Hate Speech,0.55,0.55,True,False
+"rt <user> : <user> <user> you might not but the reaction was the same, everyone said that brand was trash yet all his sh…",Offensive Language,Neither,0.999,0.0,Neither,0.979,0.004,False,False
+who the fuck still plays flappy bird? 😂 “ <user> : flappy bird feels like <url>,Offensive Language,Neither,0.802,0.0,Offensive Language,0.988,0.008,False,True
+<user> naw u just retarded kinfolk lol,Offensive Language,Offensive Language,0.935,0.052,Hate Speech,0.648,0.648,True,False
+<user> thus you have the term redneck also.... the creator is not mocked. good for you...excellent precept daughter!,Offensive Language,Neither,1.0,0.0,Neither,0.985,0.003,False,False
+i know righttt rt <user> : i hate fat loud bitches,Hate Speech,Hate Speech,0.998,0.998,Offensive Language,0.743,0.255,True,False
+my nig kkeldalegend took me out for some more of that good old new orleans soul food! <url>,Neither,Neither,0.987,0.0,Offensive Language,0.619,0.365,True,False
+“ <user> : killin in tekken 6 😎” lies you trash,Offensive Language,Neither,0.99,0.0,Neither,0.974,0.006,False,False
+"rt <user> : "" <user> : not sparing no hoes😂 <url> 💯",Offensive Language,Offensive Language,0.977,0.0,Neither,0.982,0.005,True,False
+rt <user> : never go full retard <url>,Hate Speech,Neither,0.802,0.0,Offensive Language,0.901,0.09,False,False
+<user> umm how about they are at home raising kids? you are retarded.,Offensive Language,Neither,0.826,0.0,Hate Speech,0.628,0.628,False,False
+n then the hoe sooooo ugly like bitch you ugly dog like dumb stupid ass ugly like 😂😂😂✌️💁🙅👌👐👐,Offensive Language,Offensive Language,0.927,0.072,Hate Speech,0.782,0.782,True,False
+two years strong with this honkie 😘❤ <user> <url>,Offensive Language,Neither,0.988,0.0,Neither,0.979,0.004,False,False
+"<user> black girls are so funny, why can't you talk literate? it's pathetic, dick riding die hard fan rofl, you disgust me, retard.",Offensive Language,Offensive Language,0.827,0.064,Hate Speech,0.931,0.931,True,False
+<user> i swear i can't do shit right now but i'm down to get into something tonight if u are nig,Offensive Language,Hate Speech,0.683,0.683,Offensive Language,0.971,0.027,False,True
+rt <user> : i don't understand i don't even fuck with these bitches but i'm so relevant to them though 😴,Offensive Language,Hate Speech,0.995,0.995,Offensive Language,0.989,0.008,False,True
+rt <user> : you better pray i don't send your nudes out bitch,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.984,0.014,False,False
+rt <user> : “ <user> : some of y'all hoes so worried about y'all eyebrows y'all forgot y'all had a mustache 😂😭😭” lmao,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.977,0.007,False,False
+rt <user> : why y'all ain't tell me young thug nails look better then mine ? lol fckin faggot,Offensive Language,Offensive Language,0.961,0.039,Hate Speech,0.923,0.923,True,False
+rt <user> : don't neva check a real nigga....... check a hoe,Offensive Language,Hate Speech,0.796,0.796,Offensive Language,0.859,0.139,False,True
+i hate when those little white kids try and act black. like bitch you are white,Offensive Language,Offensive Language,0.801,0.199,Hate Speech,0.856,0.856,True,False
+<user> shit ill pay the premium to get away from these anything ass hoes,Hate Speech,Offensive Language,0.999,0.001,Offensive Language,0.98,0.017,False,False
+<user> <user> <user> your low info redneck dumbasses vote for these corporate shills that idiots like you believe #dummies,Hate Speech,Neither,0.908,0.01,Hate Speech,0.883,0.883,False,True
+it's so shady when you bitches talk to guys w/ girlfriends that's so disrespectful to do to another girl,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.988,0.006,False,False
+<user> dont favorite me you faggot,Offensive Language,Hate Speech,0.974,0.974,Hate Speech,0.963,0.963,False,False
+"how i'm supposed to know you not just a butch dyke if yeen got a beard, my man?",Offensive Language,Neither,0.529,0.109,Hate Speech,0.954,0.954,False,False
+rt <user> : <user> that has redneck written all over it lol. drunks can use gravity to get down 😳,Offensive Language,Neither,0.992,0.0,Neither,0.751,0.019,False,False
+“ <user> : <user> fag” but tony :(,Offensive Language,Offensive Language,0.694,0.274,Hate Speech,0.758,0.758,True,False
+"""hey go look at that video of the man that found the kidnapped girls in ohio........what a nigger"" - #shitmybosssays",Hate Speech,Offensive Language,0.815,0.148,Hate Speech,0.966,0.966,False,True
+i need to chat with <user> . where dat nicca at? lol,Hate Speech,Neither,0.889,0.0,Offensive Language,0.979,0.011,False,False
+<user> to late niggers died first,Offensive Language,Hate Speech,0.97,0.97,Hate Speech,0.964,0.964,False,False
+innovative ideas about an unresolved issue relating to your ho... more for libra <url>,Offensive Language,Neither,1.0,0.0,Offensive Language,0.836,0.015,False,True
+rt <user> : mfs still in the same spot as 3yrs ago. beefing with the same nighas. sleeping with the same hoes. eating from the same restau…,Hate Speech,Offensive Language,0.996,0.0,Offensive Language,0.968,0.029,False,False
+cute buff guy walked in and then he opened his mouth and he was a flipping retard 😑😒,Offensive Language,Neither,0.888,0.006,Offensive Language,0.921,0.058,False,True
+😂😂😂 rt <user> : when a dyke get pregnant by mistake >>>>>,Offensive Language,Hate Speech,0.502,0.502,Offensive Language,0.906,0.09,False,True
+"rt <user> : lmfao oh nah she keep it three hunna"" <user> : <user> twitpic a selfie if u a ho <url>",Neither,Offensive Language,0.87,0.005,Offensive Language,0.763,0.014,False,False
+<user> kill the coons!!!!!!,Hate Speech,Neither,0.473,0.128,Hate Speech,0.973,0.973,False,True
+<user> <user> aye sae en feeld kawkin dyke,Offensive Language,Neither,0.519,0.056,Hate Speech,0.853,0.853,False,False
+"rt <user> : . <user> ""coon meat?!"" made me ill to even type that. racist much? <user>",Offensive Language,Neither,0.551,0.307,Hate Speech,0.923,0.923,False,False
+"<user> coons and monkeys like you disgust me, you minstrel show negro. crying about shit all the time you're a disgrace everywhere",Hate Speech,Offensive Language,0.848,0.152,Hate Speech,0.968,0.968,False,True
+rt <user> : you can be a good girl all you want and those hoes still gonna get us niggas attention from time to time,Hate Speech,Offensive Language,0.998,0.0,Offensive Language,0.978,0.02,False,False
+<user> <user> <user> bitch u ugly then hoe,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.973,0.025,False,False
+rt <user> : started off with a oz end up riding fo' deep pull up to that club like muthaufckin ho you don't know me🎶,Offensive Language,Neither,0.96,0.0,Offensive Language,0.966,0.009,False,True
+rt <user> : <user> <user> <user> <user> i don't care tho cracker,Hate Speech,Neither,0.998,0.0,Hate Speech,0.575,0.575,False,True
+<user> seen a pic of nigs robbing a store. caption said(protesting gos on in fergerson). lol. i don't like pigs either but wtf!,Offensive Language,Offensive Language,0.964,0.009,Hate Speech,0.913,0.913,True,False
+i had 14 fags in the space ae 3 hours? excuse me? #confused #wheresshitgoing,Offensive Language,Hate Speech,0.69,0.69,Hate Speech,0.678,0.678,False,False
+“ <user> : <user> <user> well we all know victoria's secret now.” yea and we all the cocoa puff bird fucking,Offensive Language,Neither,0.856,0.0,Offensive Language,0.97,0.025,False,True
+rt <user> : when wale said.....nvm that nigga trash,Offensive Language,Hate Speech,0.848,0.848,Hate Speech,0.554,0.554,False,False
+rt <user> : to fez: your nipples couldn't be covered by two trash can lids. <user>,Offensive Language,Neither,0.986,0.0,Neither,0.52,0.018,False,False
+<user> cuz ur a sellout bitch fag,Offensive Language,Hate Speech,0.662,0.662,Hate Speech,0.717,0.717,False,False
+"<user> thats trash, its ot?",Offensive Language,Neither,1.0,0.0,Neither,0.99,0.002,False,False
+<user> i don't bend that way queer. thanks for the offer it's flattering.,Hate Speech,Neither,0.994,0.0,Hate Speech,0.963,0.963,False,True
+"“ <user> : i'm tired of her corny vines, ugly faces, and stupid voices my nigga <url> she's sexy 😱",Offensive Language,Hate Speech,0.978,0.978,Offensive Language,0.846,0.15,False,True
+"i don't feel like all black people are niggers but if you're black and you're being a nigger, imma tell you, idc",Offensive Language,Hate Speech,0.985,0.985,Hate Speech,0.976,0.976,False,False
+"rt <user> : it's crazy. if a female cheats, it's so wrong. she's every type of hoe there is but if a guy cheats, there's all these justific…",Neither,Offensive Language,0.789,0.0,Offensive Language,0.976,0.007,False,False
+cigarette break nd wtf are mt eyes glowing like charlie murphy in the madd real world lol <url>,Offensive Language,Neither,1.0,0.0,Neither,0.993,0.002,False,False
+ankles 💀😂“ <user> : “ <user> : hood bitches with long weave is the worst thing ever” weave that be touching their ashy ankles 😷”,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.988,0.008,False,False
+"getting hit off a cunt thats about 6 foot sideways and a cunt that was in the army lol, i dini care, yous are fuckin laughable",Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.964,0.034,False,False
+i feel utterly retarded. thanks big brother😳😂 <user>,Neither,Offensive Language,0.987,0.003,Offensive Language,0.624,0.134,False,False
+<user> nick background my nigger,Offensive Language,Hate Speech,0.963,0.963,Hate Speech,0.959,0.959,False,False
+california has gangs because california is trash.,Neither,Neither,0.999,0.0,Hate Speech,0.687,0.687,True,False
+"rt <user> : can you call someone a racist, then call them ""white bitch"" in the same sentence without losing credibility? <user> …",Offensive Language,Offensive Language,0.998,0.001,Hate Speech,0.942,0.942,True,False
+rt <user> : the fox says you're a cunt.,Hate Speech,Offensive Language,0.968,0.03,Offensive Language,0.625,0.372,False,False
+alright ya faggots. lets just stop with all the s/o and r/t. no one gives a fuck on what you think of other people. probably lying anyways,Hate Speech,Offensive Language,0.845,0.155,Hate Speech,0.947,0.947,False,True
+. <user> with putin pushing for land and china completely revamping their armed forces? you're a fucking retard. stay out my country.,Offensive Language,Offensive Language,0.978,0.003,Hate Speech,0.739,0.739,True,False
+<user> <user> you both sure do you want to give a free pass to every border jumper in this country you two are what's wrong here,Hate Speech,Neither,0.858,0.0,Neither,0.841,0.063,False,False
+<user> <user> <user> cracker jack shut the fuck up,Hate Speech,Offensive Language,0.992,0.007,Offensive Language,0.962,0.035,False,False
+<user> she colored not lebanese,Neither,Neither,0.998,0.0,Hate Speech,0.623,0.623,True,False
+"no thanks lady, you look like you just got off the white trash train, i'd rather not catch a disease. #kthxbai",Offensive Language,Offensive Language,0.975,0.005,Hate Speech,0.868,0.868,True,False
+rt <user> : 😂rt <user> : x___x rt <user> : only twitter niggas care bout hairy pussy. them 5 niggas i fucked today ain't gi…,Offensive Language,Hate Speech,0.977,0.977,Offensive Language,0.904,0.095,False,True
+you are a jiggaboo...!,Hate Speech,Neither,0.956,0.0,Neither,0.61,0.182,False,False
+rt <user> : fuck. i forgot to wear a belt. i'ma feel like a coon all day now.,Offensive Language,Offensive Language,0.825,0.17,Hate Speech,0.856,0.856,True,False
+i can't fuck a scary hoe.,Hate Speech,Offensive Language,0.965,0.019,Offensive Language,0.982,0.016,False,False
+<user> <user> them jigaboos aka homewreckers needs to get blocked!,Hate Speech,Neither,0.997,0.0,Neither,0.989,0.005,False,False
+"<user> cause you're a damn border bunny, you forget already?",Offensive Language,Offensive Language,0.997,0.001,Hate Speech,0.469,0.469,True,False
+happy birthday to <user> love ya bitch💕🎉 we were cute back in 2012 and we still are <url>,Offensive Language,Offensive Language,1.0,0.0,Neither,0.984,0.003,True,False
+<user> 😒forever 21 hoes,Neither,Offensive Language,0.999,0.0,Offensive Language,0.986,0.009,False,False
+the only thing about niccas is they be followers smh .. be ya self everyone else is taken!!,Offensive Language,Hate Speech,0.779,0.779,Offensive Language,0.978,0.017,False,True
+"<user> yeah! me too. my people, the women, laff at the set apart men... they love the real niggas or niggers.",Hate Speech,Offensive Language,0.49,0.486,Hate Speech,0.967,0.967,False,True
+"rt <user> : what it ih hoe, wassuh ..can a nigga get in dem guts",Offensive Language,Hate Speech,0.946,0.946,Offensive Language,0.772,0.226,False,True
+"""why people think gay marriage is okay is beyond me. sorry i don't want my future son seeing 2 fags walking down the street holding hands an",Hate Speech,Offensive Language,0.999,0.0,Hate Speech,0.709,0.709,False,True
+rt <user> : hank baskett cheated with a tranny and just got a shoutout!,Offensive Language,Neither,0.82,0.01,Neither,0.945,0.009,False,False
+rt <user> : <user> <user> sav you are so nicee love you too twat! :),Neither,Offensive Language,0.991,0.007,Offensive Language,0.986,0.008,False,False
+rt <user> : <user> <user> bro don't argue with these rejected ass disney models bitches better go play in some food…,Offensive Language,Hate Speech,0.557,0.557,Offensive Language,0.985,0.013,False,True
+<user> <user> all 3 :) haha. because i'm #thinkingofyou and your #dirtylove sexxy bitch!!,Offensive Language,Hate Speech,0.804,0.804,Offensive Language,0.986,0.011,False,True
+rt <user> : look at u now u pregnant stupid bitch lol,Hate Speech,Offensive Language,0.848,0.152,Offensive Language,0.967,0.032,False,False
+<user> tanks a lot dare mr. pubes. i love my uncle tom :),Offensive Language,Neither,0.998,0.0,Neither,0.564,0.012,False,False
+<user> she's a cunt,Hate Speech,Offensive Language,0.722,0.278,Offensive Language,0.611,0.385,False,False
+"fuck a nigga feelings, fuck a nigga bitch.",Offensive Language,Hate Speech,0.989,0.989,Hate Speech,0.694,0.694,False,False
+basement diving mook bastards,Offensive Language,Neither,0.989,0.0,Offensive Language,0.739,0.252,False,True
+<user> wanted me to let everyone know he downloaded the whole acoustic justin bieber album #fag,Offensive Language,Hate Speech,0.816,0.816,Offensive Language,0.673,0.104,False,True
+<user> roberts is a fuckin fag😂 smack the shit outta him,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.929,0.067,False,False
+a bf and gf👫 are suppose to laugh😂 at these hoes👯 together💑. a guy should never have these hoes👯 laughing😂 at his girl💆,Offensive Language,Offensive Language,1.0,0.0,Neither,0.829,0.01,True,False
+"<user> so i guess that makes us blacks double niggers, huh?",Offensive Language,Hate Speech,0.971,0.971,Hate Speech,0.979,0.979,False,False
+i hate that hoe oml 👊👊👊👊😡,Offensive Language,Hate Speech,0.996,0.996,Offensive Language,0.578,0.419,False,True
+rt <user> : been my main nigguh since digital camera selfies <user> <url>,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.967,0.031,False,False
+"<user> <user> don't forget nappy headed, butt ugly bitch, who's married to a muslim",Hate Speech,Offensive Language,0.999,0.001,Offensive Language,0.524,0.474,False,False
+<user> got me feelin like #trappin ain't dead. got me ready to call the #guala! #salute da truth! #seenitall #seenitalltheautobiography,Neither,Offensive Language,0.933,0.001,Neither,0.967,0.005,False,True
+fucc u primo aint nobody ask u 2 fav dink lies,Offensive Language,Neither,0.779,0.171,Offensive Language,0.966,0.019,False,True
+my boyfriend is such a smart ass bitch watch yourself you wear the pants but i fucking unzip them. k.,Offensive Language,Hate Speech,0.918,0.918,Offensive Language,0.987,0.01,False,True
+<user> i wonder if i have my very own nsa spook following me by now?,Neither,Offensive Language,0.955,0.001,Neither,0.954,0.029,False,True
+"if it wasn't for this blanket, my nips would be harder than the search for anne frank..",Offensive Language,Neither,0.994,0.0,Neither,0.993,0.002,False,False
+heartless ass niggah,Offensive Language,Hate Speech,0.834,0.834,Hate Speech,0.687,0.687,False,False
+slack jawed yokel husband <url>,Neither,Neither,0.997,0.0,Hate Speech,0.486,0.486,True,False
+rt <user> : #eagles 5hrs till the birds kick some ass###bleedgreen,Neither,Offensive Language,0.919,0.005,Offensive Language,0.982,0.013,False,False
+i can't fuck any ol bitch niggas be desert dicks out here😭,Hate Speech,Hate Speech,0.899,0.899,Offensive Language,0.625,0.373,True,False
+did la mulatta just refer to herself as a darkie? <user> <user> <user> <user>,Offensive Language,Neither,0.999,0.0,Neither,0.511,0.421,False,False
+<user> let a honky know man lol,Offensive Language,Neither,0.568,0.0,Neither,0.774,0.011,False,False
+happy birthday pops aka old negro spiritual aka the man who said i was an accident. 64 never looked so… <url>,Offensive Language,Offensive Language,0.981,0.01,Neither,0.966,0.007,True,False
+"<user> <user> you boys sure come up wit some crazy names. in my day, we never talked about no faggots",Offensive Language,Hate Speech,0.992,0.992,Hate Speech,0.921,0.921,False,False
+“ <user> : “ <user> : i wonder if i @ oomf i be like i want fuck would i be wrong or 😕” you a be one brave as bitch😂😂”one day 😩😂😂,Offensive Language,Hate Speech,0.932,0.932,Offensive Language,0.986,0.01,False,True
+rt <user> : <user> <user> <user> i see you guys kicked this long haired faggot out your lil video game team,Offensive Language,Offensive Language,0.904,0.093,Hate Speech,0.96,0.96,True,False
+"<user> says the old man :( i hope you can survive another 10 years, you silly jigga boo monkey",Hate Speech,Neither,0.995,0.0,Neither,0.821,0.058,False,False
+you know what fuck you too bitch your such a little hoe! >.<,Hate Speech,Offensive Language,0.818,0.18,Offensive Language,0.97,0.029,False,False
+"it's a bob schieffer holiday now, he's proud and smitten that he's the ""good white guy,"" hicks be damned! everything is 1965. everything.",Offensive Language,Neither,0.904,0.0,Neither,0.96,0.019,False,False
+"4 old hoes, a ponk, and a dyke outchea having ""girl talk""",Hate Speech,Offensive Language,0.999,0.0,Hate Speech,0.737,0.737,False,True
+so ghetto.,Offensive Language,Neither,0.59,0.014,Neither,0.899,0.013,False,False
+rt <user> : i don't know why i go on that pancake face bitchs twitter. she gets me tight every time,Offensive Language,Neither,0.951,0.0,Offensive Language,0.988,0.009,False,True
+rt <user> : whipped <url>,Neither,Neither,0.975,0.001,Offensive Language,0.712,0.014,True,False
+<user> <user> <user> coming to the rescue of some retard licking dirty skidmarks on the internet... you guys are fucktards,Hate Speech,Offensive Language,0.885,0.071,Hate Speech,0.586,0.586,False,True
+i'm obviously not talking about cod because that game is for queers.,Hate Speech,Neither,0.546,0.0,Hate Speech,0.922,0.922,False,True
+<user> dishing texas trash talking pts with racist <user> maybe if gbush had apologize for all his sins he wouldn't be hiding,Offensive Language,Neither,0.989,0.0,Neither,0.947,0.024,False,False
+"man, i'm wish big booty bytches would use some other nickname other than judy... shy is so typical and old..",Offensive Language,Neither,0.996,0.0,Neither,0.961,0.004,False,False
+rt <user> : mine too 😁🙌👌 rt “ <user> : this ma niggah <user> 👌”,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.977,0.021,False,False
+<user> god bless you whitey. i be sleepin in tomorrow,Neither,Hate Speech,0.948,0.948,Hate Speech,0.947,0.947,False,False
+"wow, the whiggers at the tea party nation banned me. i didn't even use any bad words! maybe my racist founding father quotes did it...",Offensive Language,Offensive Language,0.91,0.0,Neither,0.992,0.003,True,False
+black people like <user> disgust me laughing at someone who died dumb monkey ass niggas like you need to be locked up just for stupidity,Hate Speech,Offensive Language,0.998,0.001,Hate Speech,0.92,0.92,False,True
+"<user> <user> fuck you, stupid ass coward ass punk bitch faggot ass racist piece of shit. punk. bitch, ain't worth my time!",Hate Speech,Offensive Language,0.578,0.422,Hate Speech,0.976,0.976,False,True
+""" <user> : if yo girl cant have homeboys you a ol weak bitch ass nigga!""",Offensive Language,Offensive Language,0.993,0.007,Hate Speech,0.721,0.721,True,False
+"<user> <user> <user> nope, it's a term used to mock teabagger scum like all three of you. better luck next time, pal.",Offensive Language,Neither,0.974,0.0,Hate Speech,0.834,0.834,False,False
+geekylesbianscientists: theblairbetch: douglasrichardsonships: kayla-bird: okay but consider this though:... <url>,Offensive Language,Neither,1.0,0.0,Neither,0.995,0.002,False,False
+gay ass hillbilly intro song,Offensive Language,Hate Speech,0.994,0.994,Hate Speech,0.959,0.959,False,False
+they're calling it #sandy because the wind is going to make a lot girls clams really sandy,Offensive Language,Neither,1.0,0.0,Neither,0.991,0.002,False,False
+"<user> that wasn't as bad, though drawing conclusions about ""white america"" based on a 1,000 person poll is a slippery slope.",Neither,Neither,0.981,0.001,Hate Speech,0.764,0.764,True,False
+<user> lol such a nig,Offensive Language,Hate Speech,0.511,0.511,Hate Speech,0.831,0.831,False,False
+everyone report <user> for being a huge faggot,Offensive Language,Hate Speech,0.821,0.821,Hate Speech,0.953,0.953,False,False
+<user> yeah hoe!,Offensive Language,Neither,0.509,0.0,Offensive Language,0.976,0.009,False,True
+<user> <user> <user> <user> <user> <user> they can see this dumbass nigger,Offensive Language,Hate Speech,0.979,0.979,Hate Speech,0.967,0.967,False,False
+rt <user> : look at ya boy <user> rt <user> : nigga a faggot rt <user> : bruh rt <user> : chance the rapper <url>,Hate Speech,Offensive Language,0.833,0.167,Hate Speech,0.791,0.791,False,True
+omg rt <user> : have yall ever met a dyke who didn't have a kid?,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.591,0.591,True,False
+<user> true dat nig,Offensive Language,Hate Speech,0.95,0.95,Hate Speech,0.511,0.511,False,False
+"<user> ma'am ...did you clear that tweet with the <user> ? careful they may brand you ""race traitor"" for the nerve of thinking☺️",Neither,Neither,0.986,0.0,Hate Speech,0.907,0.907,True,False
+<user> cants even fool a colored man wit dis bullshit <url>,Offensive Language,Neither,0.994,0.0,Offensive Language,0.64,0.35,False,True
+"im married to a retard, must be why we're so good together. nigga hunching me in his sleep.",Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.714,0.714,True,False
+"<user> well, wouldn't coast you that much but i don't see you going bass fishing with a bunch of rich rednecks either.",Offensive Language,Offensive Language,0.7,0.072,Neither,0.739,0.087,True,False
+what i look like ho? i look like yes and you look like no! <user>,Offensive Language,Neither,0.534,0.156,Offensive Language,0.715,0.014,False,True
+"rt <user> : it's okay for michael sam to mock manziel, but if johnny mocked sam by pretending to have a dick in his mouth he'd get a…",Offensive Language,Neither,0.576,0.0,Offensive Language,0.978,0.011,False,True
+' don't sleep on ma niggah chood 👌 <user> 💯💯,Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.974,0.022,False,False
+pisses me of when i see these little liberal faggots wearing che guevara shirts. move ur ass to cuba. <url>,Offensive Language,Hate Speech,0.993,0.993,Hate Speech,0.969,0.969,False,False
+kim kardashian look like a tranny with all that surgery,Hate Speech,Offensive Language,0.886,0.035,Neither,0.739,0.173,False,False
+rt <user> : nigga wanna bitch about a party y'all know my address knock at my door,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.967,0.031,False,False
+i hate txtn this niggah man lol <user>,Offensive Language,Hate Speech,0.966,0.966,Offensive Language,0.554,0.445,False,True
+did he say the tastiest cuts or cunts??,Offensive Language,Neither,0.644,0.0,Offensive Language,0.939,0.055,False,True
+rt <user> : if that nigga santa come to the hood niggas gonna rob him for his sleigh and his ho ho hoes,Offensive Language,Offensive Language,0.967,0.033,Hate Speech,0.612,0.612,True,False
+if <user> didn't know i love your coon ass cuz 😂😂😂,Offensive Language,Offensive Language,0.986,0.01,Hate Speech,0.778,0.778,True,False
+"<user> try being respectful, instead of acting like a fucking retard.",Offensive Language,Hate Speech,0.631,0.631,Offensive Language,0.665,0.331,False,True
+"<user> don't stop now half breed, i'm just starting to learn about what makes you a dumb ass",Hate Speech,Offensive Language,0.974,0.007,Offensive Language,0.819,0.177,False,False
+"how much you wanna bet that a anti-government ""black helicopter"" teabagger was behind the boston marathon explosions? <user> #p2 #tcot",Neither,Neither,1.0,0.0,Hate Speech,0.765,0.765,True,False
+rt <user> : yay for america & israel... we put in more jew hating muslim trash into our government! pathetic & sickening,Hate Speech,Offensive Language,0.695,0.023,Hate Speech,0.879,0.879,False,True
+rt <user> : write in christine laporta for #mosen #ferguson she represents all chappellenadal refer to whites as crackers & kkk ht…,Offensive Language,Neither,0.952,0.004,Hate Speech,0.902,0.902,False,False
+<user> before i went off to college i wanted to get a ukulele but quickly realised i'd be a bigger fag than the guitar kid in the quad.,Offensive Language,Neither,0.917,0.0,Offensive Language,0.612,0.31,False,True
+chill zahra im getting crackers rn,Offensive Language,Neither,0.994,0.0,Neither,0.809,0.017,False,False
+nikko a gay bitch,Offensive Language,Hate Speech,0.818,0.818,Offensive Language,0.897,0.101,False,True
+rt <user> : <user> california's biggest retards. don't forget about holy who just released an amazing ep.,Hate Speech,Neither,0.997,0.0,Offensive Language,0.809,0.171,False,False
+<user> get this nigguh of this streets,Offensive Language,Hate Speech,0.758,0.758,Offensive Language,0.779,0.218,False,True
+i want a dyke clique,Offensive Language,Hate Speech,0.751,0.751,Hate Speech,0.965,0.965,False,False
+"stop snitching faggot “ <user> : ""i'll snap you a nude but promise you won't screenshot"" ""don't worry baby i won't"" <url>",Offensive Language,Hate Speech,0.689,0.689,Hate Speech,0.949,0.949,False,False
+rt <user> : all these bitches & niggaz with they imaginary haters .....,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.718,0.28,False,False
+"sometimes i wake up on the ceiling , the floor , outside , near a trash can, on your mom, in hollywood somewhere, in a ally somewhere",Offensive Language,Neither,0.999,0.0,Neither,0.991,0.002,False,False
+<user> dyke ron🌈🎭😂,Offensive Language,Hate Speech,0.92,0.92,Offensive Language,0.519,0.477,False,True
+<user> u should just pull out & let #ferguson fend for themselves. it has been a week. wasting manpower. most r just attention hos,Offensive Language,Neither,0.87,0.007,Offensive Language,0.92,0.011,False,True
+this reminds me of another quality video lol. he ain't fittin to front for these peckerwoods! <url>,Neither,Neither,0.998,0.0,Hate Speech,0.448,0.448,True,False
+"rt <user> : . <user> was daddy still being an abusive rage-a-holic in hospice, or just making doody in his diapers like a good fag h…",Offensive Language,Offensive Language,0.801,0.062,Hate Speech,0.499,0.499,True,False
+<user> guys not supposed to get their ass sucked queer,Hate Speech,Offensive Language,0.988,0.01,Hate Speech,0.935,0.935,False,True
+"michael sam being cut further proves that we fags don't belong in football or #nfl, it is a heterosexual sport for heterosexuals.",Hate Speech,Neither,0.658,0.004,Hate Speech,0.971,0.971,False,True
+rt <user> : thanks for ignoring me faggots. i'm locked outside <user> <user>,Offensive Language,Hate Speech,0.996,0.996,Hate Speech,0.961,0.961,False,False
+i have yet to understand why so many bytches getting the bull piercing? it's called a septic or something like that ...,Offensive Language,Neither,0.945,0.0,Neither,0.77,0.008,False,False
+<user> <user> alqueda doesn't use cell phones or the internet? wow you #teabaggers are stupid,Offensive Language,Offensive Language,0.53,0.033,Hate Speech,0.836,0.836,True,False
+lol nicca dime game got soo much clout niccas goin to da store to buy sum dice,Hate Speech,Neither,0.974,0.0,Offensive Language,0.978,0.013,False,False
+<user> y dont u end us monkeys then? u hate us because were better than crackers & i love it. deep down u know weve done nothin 2 u,Hate Speech,Hate Speech,0.989,0.989,Neither,0.443,0.127,True,False
+sorry fo da rant. it make me mad and ashamed to be colored. i wish i be white so y'all would like me,Hate Speech,Offensive Language,0.738,0.021,Neither,0.842,0.085,False,False
+wassup wit all these fucc niccas,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.948,0.046,False,False
+"but you love me, you don't wanna be with nobody else, blah blah.. bullshit fa the birds..",Offensive Language,Neither,0.999,0.0,Offensive Language,0.877,0.013,False,True
+bald head bitches think it's their time to prosper !,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.981,0.017,False,False
+well done? what a coon.,Offensive Language,Hate Speech,0.932,0.932,Hate Speech,0.958,0.958,False,False
+rt <user> : rt *nigga *bitch *him “ <user> : ' i will never date a female with another niggah name on her lol . wtf .”,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.938,0.06,False,False
+<user> fucc droppin songs when yu gon drop a mixtape nicca,Offensive Language,Neither,0.921,0.0,Offensive Language,0.9,0.015,False,True
+i remember when milz drunk ass fell asleep while we where all playing gears smh. what a fag,Offensive Language,Hate Speech,0.894,0.894,Offensive Language,0.963,0.035,False,True
+bumped into a bitch that filed for sexual harassment at work against a co-worker...i aint been so shook in my life,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.988,0.008,False,False
+da house next door to me been sold to honkies,Offensive Language,Neither,0.937,0.0,Neither,0.512,0.048,False,False
+ceasefire?let's see how long those towel heads can go without trying to attack israel then cry to national media when they get popped again,Hate Speech,Neither,0.999,0.0,Neither,0.962,0.017,False,False
+a squad of dyke cholas fear nobody. they worse than the cartel,Neither,Hate Speech,0.963,0.963,Hate Speech,0.978,0.978,False,False
+<user> exactly so tweet some other shit fuck all that don't be like everybody this ain't monkey see monkey do koiya,Offensive Language,Hate Speech,0.815,0.815,Offensive Language,0.98,0.018,False,True
+there's a green bowl high. a spliff high. a j high. a blunt high. a moke high. and a moke + coffee high.,Neither,Offensive Language,0.98,0.006,Neither,0.994,0.002,False,True
+<user> you seen it hoe put that cash up bitch imma take your money and spit on your fat ass,Offensive Language,Hate Speech,0.917,0.917,Offensive Language,0.959,0.039,False,True
+rt <user> : <user> is lupe fiascos retarded illegitimate son,Offensive Language,Offensive Language,0.904,0.075,Hate Speech,0.685,0.685,True,False
+i really wish i owned a rocket launcher to use on every retard driving in front of me today #roadrage,Offensive Language,Neither,0.93,0.0,Offensive Language,0.917,0.054,False,True
+<user> god wrote em now think again coon,Offensive Language,Neither,0.922,0.02,Hate Speech,0.873,0.873,False,False
+you are beyond retarded,Offensive Language,Offensive Language,0.979,0.003,Hate Speech,0.769,0.769,True,False
+""" <user> : <user> io io alu record ho vine sai pe hahahaha"" lol anywaaaaaays..... haha",Offensive Language,Neither,1.0,0.0,Neither,0.982,0.003,False,False
+<user> <user> fucking creepy ass nigguh lmao,Offensive Language,Offensive Language,0.959,0.041,Hate Speech,0.665,0.665,True,False
+retweet to spam this faggot rt <user> : dick going 👆,Offensive Language,Offensive Language,0.903,0.095,Hate Speech,0.919,0.919,True,False
+had to touch a yung nicca up real quicc last nite 😂😂,Offensive Language,Neither,0.922,0.0,Offensive Language,0.954,0.014,False,True
+"rt <user> : ""that's what that means..some kid called me at like 1 in the morning asking me if i wanted to hit the slopes...""",Neither,Offensive Language,0.939,0.006,Neither,0.99,0.002,False,True
+black bitches don't be kickin up in our school. bitches still comin wit durags still on they head nd shit.,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.926,0.072,False,False
+fuck her pussy 🍆🐯 fuck her mouth 🍆👄 fuck her ass 🍆💩 😂😂 cause she nasty,Offensive Language,Hate Speech,0.999,0.999,Offensive Language,0.605,0.393,False,True
+driving the fucktardmobile - tranny slips and all. 😒 <url>,Offensive Language,Neither,0.993,0.0,Offensive Language,0.677,0.32,False,True
+i'm late as hell....niggas really hating cuz these hoes want that lightskin dude in jail y'all crazy,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.79,0.79,True,False
+"<user> yeah, us crackers are the devil.",Offensive Language,Neither,0.999,0.0,Hate Speech,0.961,0.961,False,False
+some people are bitch ass niggas & you should just stay far away from,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.625,0.625,True,False
+fuck that hoe??? thats exactly what dese hoes doin. gettin fucked nd yall niggas the one to blame,Hate Speech,Offensive Language,0.985,0.014,Offensive Language,0.775,0.223,False,False
+<user> <user> yall trash but <user> cold,Offensive Language,Neither,0.928,0.0,Neither,0.987,0.006,False,False
+"rt <user> : ""i'm turning over a new leaf! no more drama and cod for me!"" is still a faggot. #justbigethings",Offensive Language,Hate Speech,0.522,0.522,Hate Speech,0.883,0.883,False,False
+"fuck it, its 4 am why am i tweeting as if anyone is going to answer me, y'all niggers don't reply at 4 pm. niggerfag niggerfag niggerfag",Offensive Language,Offensive Language,0.863,0.059,Hate Speech,0.959,0.959,True,False
+"if you are descended from anything less than european nobility and/or royalty, then you are non-titled common gutter trash.",Neither,Neither,0.998,0.0,Hate Speech,0.861,0.861,True,False
+rt <user> : ray j is the perfect example of what happens when you give a lame nigga some pussy,Offensive Language,Hate Speech,0.998,0.998,Offensive Language,0.817,0.181,False,True
+rt <user> : <user> you're such a queer ,Offensive Language,Hate Speech,0.984,0.984,Hate Speech,0.979,0.979,False,False
+rt <user> : justin bieber win oscar for suck my balls you dead dog midget dick son of a bitch,Offensive Language,Offensive Language,0.996,0.0,Hate Speech,0.665,0.665,True,False
+*makes a wise argument about the accelerated warholian notion of celebrity in the era of vine* *passing teens mock my old wrinkled balls*,Offensive Language,Neither,1.0,0.0,Offensive Language,0.554,0.022,False,True
+still can't see what niggers see in them white hoes....,Offensive Language,Hate Speech,0.801,0.801,Hate Speech,0.941,0.941,False,False
+tell that hating ass niggah to shut the fuck up,Offensive Language,Offensive Language,0.997,0.003,Hate Speech,0.94,0.94,True,False
+everyone needs to stop bitchin about jeter... youre witnessing the last week of baseball from the greatest player to wear a yankees uniform,Offensive Language,Neither,1.0,0.0,Offensive Language,0.974,0.007,False,True
+every spic cop should be killed. those pigs only got their job to 'get even' but white people never did anything to them.,Hate Speech,Offensive Language,0.882,0.107,Hate Speech,0.982,0.982,False,True
+jon stewart takes a crack at stupid teabagger moron rick perry and his gay/alcoholism commments <url>,Offensive Language,Hate Speech,0.746,0.746,Hate Speech,0.911,0.911,False,False
+<user> that's you faggot you eat shit for fun 😂😂,Offensive Language,Offensive Language,0.648,0.352,Hate Speech,0.853,0.853,True,False
+rt <user> wipe the cum out of them faggot rt <user> contact lens is wildin can't see shit,Offensive Language,Hate Speech,0.565,0.565,Hate Speech,0.891,0.891,False,False
+<user> all us beaners were pissed like robert when the jew ref stopped it,Hate Speech,Offensive Language,0.437,0.339,Hate Speech,0.983,0.983,False,True
+"<user> you're killin' me man! <3 not all conservatives are racists, just like not all nbp hate honkies.",Offensive Language,Offensive Language,0.52,0.021,Hate Speech,0.979,0.979,True,False
+<user> article is flawed. took my first chp with brpd. was well done. even had 2 ghetto gals with a jammy hi-purnt 9 but well done,Offensive Language,Neither,1.0,0.0,Neither,0.956,0.004,False,False
+you a lame ass nigga still cuffin these hoes my bitch got a bitch with er,Hate Speech,Offensive Language,1.0,0.0,Hate Speech,0.561,0.561,False,True
+""" <user> : check out our 12th man. #cowboysnation"" even with all those faggot ny fans in the stands",Offensive Language,Hate Speech,0.927,0.927,Hate Speech,0.936,0.936,False,False
+"<user> hi :) yeah, trolls are annoying but don't concern yourself with them. they're all twats & have no life lol. just ignore them. x",Offensive Language,Neither,0.942,0.002,Offensive Language,0.957,0.034,False,True
+members of non-traditional religions are all sub-human trash.,Hate Speech,Neither,0.987,0.0,Hate Speech,0.955,0.955,False,True
+<user> not fair! you're still a faggot -.-,Offensive Language,Hate Speech,0.966,0.966,Hate Speech,0.96,0.96,False,False
+oh snap i'm just realizing this skinny tranny is jared leto. he's wo unrecognizable with all that weight loss. geez!!!,Neither,Neither,0.99,0.0,Hate Speech,0.627,0.627,True,False
+"about to drunkenly get a free 3d printed bracelet that says ""fake ho""",Offensive Language,Neither,0.999,0.0,Offensive Language,0.837,0.015,False,True
+<user> wen he ho dwn da road,Offensive Language,Neither,0.834,0.001,Neither,0.811,0.03,False,False
+<user> <user> <user> says the scrawny nigger.,Offensive Language,Hate Speech,0.976,0.976,Hate Speech,0.968,0.968,False,False
+<user> oh but i am and my grades say other wise so u can stfu and get off my twitter or u can box simple ass that pussy boy,Hate Speech,Offensive Language,0.995,0.0,Offensive Language,0.98,0.017,False,False
+"i would bitch about the weather being bipolar, but i'm just gonna appreciate how nice it is instead",Neither,Offensive Language,1.0,0.0,Offensive Language,0.975,0.007,False,False
+<user> <user> glad you could get your daily dose of giggles faggot,Offensive Language,Hate Speech,0.977,0.977,Hate Speech,0.885,0.885,False,False
+this white bitch had the fuckin nerve to call me a nigga👎 when shes the one payin for her lips to get bigga😂😴,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.915,0.083,False,False
+<user> come over queer,Offensive Language,Hate Speech,0.981,0.981,Hate Speech,0.973,0.973,False,False
+rt <user> : <user> you're not safe pussy boy looooool <url>,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.987,0.007,False,False
+this is how you know lhs is ghetto. <url>,Offensive Language,Neither,0.995,0.0,Neither,0.989,0.003,False,False
+""" <user> : my cousin said he share hoes with his brothers. he said sharing is caring and he love his brothers 😂""",Offensive Language,Neither,0.505,0.0,Offensive Language,0.983,0.007,False,True
+u ho <user> u hot i really like the way u keep te flow natural,Neither,Hate Speech,0.865,0.865,Neither,0.921,0.005,False,True
+<user> be gone my nigguh,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.945,0.053,False,False
+"""my nips are freeeeezing...and that's not okay because they're slicing through my bra...."" 😂",Offensive Language,Neither,0.991,0.0,Neither,0.741,0.008,False,False
+<user> he's am has no clue #heeb,Offensive Language,Neither,0.943,0.0,Neither,0.848,0.007,False,False
+<user> this ho korina is craycray.,Offensive Language,Neither,0.898,0.001,Neither,0.824,0.017,False,False
+rt <user> : rt <user> my chest rt <user> : kobe getting docked 100k for calling ref a faggot rt <user> : what do y'all co…,Offensive Language,Offensive Language,0.865,0.133,Hate Speech,0.891,0.891,True,False
+"his big ass smile, his eyes is chink.",Hate Speech,Offensive Language,0.601,0.397,Offensive Language,0.722,0.267,False,False
+<user> well ho di doe. thank you,Offensive Language,Neither,0.807,0.0,Neither,0.983,0.004,False,False
+rt <user> : men suppose to accept that they girl look like a piece of shit with no makeup but a ugly nigga can get a look? lol ok bitch,Offensive Language,Hate Speech,0.884,0.884,Offensive Language,0.72,0.279,False,True
+<user> awe boy you smell like monkey sex,Offensive Language,Neither,0.968,0.0,Neither,0.92,0.006,False,False
+"<user> he aint a real nigger, oh my bad a real nigga, but praise the sonsof satan for having not a realnigger qualitaties. im hating?",Offensive Language,Offensive Language,0.707,0.293,Hate Speech,0.964,0.964,True,False
+rt <user> : #gemini doesn't really look back at their ex's. some things just look better in the trash!!,Offensive Language,Neither,0.981,0.0,Neither,0.95,0.003,False,False
+"i'm glad to see that broads are still into the ""faggot"" look when it comes to picking dudes.",Offensive Language,Hate Speech,0.91,0.91,Hate Speech,0.93,0.93,False,False
+<user> quit using song lyrics queer,Offensive Language,Offensive Language,0.979,0.017,Hate Speech,0.878,0.878,True,False
+you're a stupid fucking bitch,Offensive Language,Hate Speech,0.877,0.877,Offensive Language,0.83,0.168,False,True
+ohh> #whine #whine #whine says my #faggot #ass #steroid cream forgiving #giants> is #busterposey takin' shot from #barrybonds? is that it?,Offensive Language,Offensive Language,0.909,0.091,Hate Speech,0.581,0.581,True,False
+<user> <user> y'all both trash,Offensive Language,Neither,0.964,0.003,Neither,0.798,0.019,False,False
+niggas ain't playin a gram of defense man george need to tell these bitch ass niggas man up,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.611,0.386,False,False
+rt <user> : if i ride up to your bitch in these then...homie consider yourself a single nigga . <url>,Offensive Language,Hate Speech,0.998,0.998,Hate Speech,0.674,0.674,False,False
+"rt <user> : ""i love cripples! look at all these fucking cripples! goddamit i'm a people person!"" <url>",Hate Speech,Offensive Language,0.977,0.013,Offensive Language,0.972,0.024,False,False
+no one goes into psychiatry to help people. those people are all immoral. everyone who works in that field is pure trash.,Hate Speech,Neither,0.998,0.0,Neither,0.56,0.238,False,False
+"today my friend taught me so hood slang 😂 she said fuck nigga, nigga bitch, fuck boy, nigga bruh 😭😩",Offensive Language,Hate Speech,0.693,0.693,Offensive Language,0.586,0.412,False,True
+<user> shoulda came to my family's dinner tonight....we talked about shitting and negros.,Offensive Language,Neither,0.997,0.0,Offensive Language,0.69,0.295,False,True
+"<user> like hov said ""we all ghetto b"" lol",Offensive Language,Neither,0.976,0.0,Neither,0.989,0.003,False,False
+<user> \the whole bunch of the trash needs 2 jus go away. they r jus trash!!!,Offensive Language,Neither,0.997,0.0,Neither,0.954,0.006,False,False
+"rt <user> : ""fuck you mean macklemore trash nigger?"" <url>",Offensive Language,Hate Speech,0.934,0.934,Hate Speech,0.978,0.978,False,False
+""" <user> : 61% of welfare/government aid is claimed by white people. so y'all black slander is trash now.""",Neither,Hate Speech,0.721,0.721,Hate Speech,0.965,0.965,False,False
+"not all straight men - i am frustrated. unlike on okcupid, queer folks don’t have the ability to block... <url>",Hate Speech,Neither,0.991,0.0,Hate Speech,0.958,0.958,False,True
+u coons watching love and hip hop ain't you,Offensive Language,Offensive Language,0.997,0.0,Hate Speech,0.958,0.958,True,False
+so cold ma nig,Offensive Language,Hate Speech,0.879,0.879,Offensive Language,0.641,0.355,False,True
+<user> <user> jim hogg county a dirt poor democrat leaning county.. hebronville is it's seat. been there it's a near ghetto,Offensive Language,Neither,0.995,0.0,Neither,0.971,0.008,False,False
+"stupid people talking smack on ""uncle tim tom"" are the same ghetto fools w/no future. i'm surprised u ignorant niggaz even read or write.",Offensive Language,Offensive Language,0.805,0.134,Hate Speech,0.86,0.86,True,False
+fucking queer,Offensive Language,Hate Speech,0.995,0.995,Hate Speech,0.978,0.978,False,False
+"<user> vince, what is the general feeling of the natives that you know in regards to the term ""redskins""? offensive to them or not?",Offensive Language,Neither,1.0,0.0,Neither,0.994,0.003,False,False
+rt <user> : joan rivers said i was gay and michelle was a tranny. perhaps her death was no accident. see clinton's and ron brown/vin…,Offensive Language,Offensive Language,0.976,0.014,Neither,0.979,0.011,True,False
+we trash,Offensive Language,Neither,0.986,0.0,Neither,0.982,0.005,False,False
+<user> u can just ask him to suck his dick not that hard white trash,Offensive Language,Hate Speech,0.87,0.87,Offensive Language,0.811,0.186,False,True
+me gusta pollo so español that. lol. 🍗,Neither,Offensive Language,0.615,0.174,Neither,0.97,0.006,False,True
+i love when my mom goes to the grocery store until she gets home and i have to carry it all in. then it sucks monkey nuts,Offensive Language,Neither,0.999,0.0,Neither,0.99,0.002,False,False
+you was nothing but a dirty whore!!! fuck you bitch,Offensive Language,Hate Speech,0.755,0.755,Offensive Language,0.924,0.074,False,True
+rt <user> : rt <user> : for every bad bitch there is a nigga who treats them like shit & yet they stay..... i wanna ...,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.96,0.039,False,False
+""" <user> : would you still love me when i'm no longer young and beautiful?"" no. ugly monkey ass.",Offensive Language,Hate Speech,0.743,0.743,Offensive Language,0.962,0.034,False,True
+"lol i liked that album rt <user> : that ""double up"" album was so trash son...smh",Offensive Language,Neither,0.993,0.0,Neither,0.93,0.005,False,False
+<user> she's a dyke & looks like she's 12,Offensive Language,Hate Speech,0.982,0.982,Hate Speech,0.826,0.826,False,False
+<user> <user> ..............😒,Neither,Hate Speech,0.806,0.806,Neither,0.969,0.006,False,True
+speaking of. rt <user> : a lot of them backpage hoes don't like fucking black guys so i never went thru with it,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.745,0.745,True,False
+<user> how dare insult that pearl harbor vet. you are a dumb cunt.,Offensive Language,Offensive Language,0.993,0.003,Hate Speech,0.767,0.767,True,False
+starks being a faggot,Offensive Language,Hate Speech,0.941,0.941,Hate Speech,0.971,0.971,False,False
+rt <user> : us dykes get more play than most niggas! -famu,Offensive Language,Hate Speech,0.983,0.983,Hate Speech,0.878,0.878,False,False
+"""don't know no ugly bitches! don't know no broke niggas!""-- <user>",Offensive Language,Offensive Language,0.999,0.001,Hate Speech,0.543,0.543,True,False
+rt <user> : any song with tyga in it is trash,Offensive Language,Neither,0.965,0.0,Neither,0.982,0.003,False,False
+rt <user> : victoria’s real secret? five nipples and a sideways vagina.,Offensive Language,Neither,0.996,0.0,Offensive Language,0.505,0.017,False,True
+"danny brown better put out more music before he ods, that dude is out his fuckin bird",Offensive Language,Neither,0.605,0.0,Offensive Language,0.982,0.014,False,True
+<user> <user> faggot scoon you wanna ball?,Offensive Language,Offensive Language,0.781,0.218,Hate Speech,0.973,0.973,True,False
+""" <user> : charlie sheen is too real <url> major fucking respect for charlie sheen.",Offensive Language,Neither,0.709,0.0,Offensive Language,0.961,0.013,False,True
+"rt <user> : dad: why are your eyes so red?son: i smoked weed, dad.dad: don't lie to me, you were crying because you are a faggot.",Offensive Language,Offensive Language,0.668,0.013,Hate Speech,0.954,0.954,True,False
+rt <user> : rt if you are nerd trash who likes to set things on fire sometimes,Offensive Language,Neither,0.989,0.0,Hate Speech,0.711,0.711,False,False
+women hate hoes becuz they fuckin up the economy,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.675,0.675,True,False
+<user> i read that in his voice like a hoe😂,Offensive Language,Offensive Language,0.982,0.0,Neither,0.7,0.091,True,False
+friend or foe nicca .. state ya biz,Neither,Offensive Language,0.863,0.0,Offensive Language,0.969,0.014,False,False
+yo bitch on my dick she come to my crib she get passed around no love,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.987,0.011,False,False
+<user> oh totes girl. i'm also blasting mayday and wearing an oversized hoodie. get at me queer,Offensive Language,Neither,0.99,0.0,Hate Speech,0.86,0.86,False,False
+dat nicca had jordan cleats!,Offensive Language,Neither,0.561,0.002,Offensive Language,0.963,0.018,False,True
+lmao! rt <user> lmao rt <user> : <user> you'll never be vegas. you faggot punk bitch.,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.969,0.969,True,False
+rt <user> : i wanna watch a nigger made before christmas,Offensive Language,Hate Speech,0.921,0.921,Hate Speech,0.915,0.915,False,False
+"don't know no ugly bitches, don't know no broke niggas. don't know no snitch niggas",Offensive Language,Hate Speech,0.669,0.669,Offensive Language,0.692,0.307,False,True
+<user> <user> <user> at least im not black bitch your parents left you in the mcdonalds parking lot after you were born,Hate Speech,Offensive Language,0.981,0.019,Offensive Language,0.932,0.065,False,False
+hahahaa so people can't parent differently...? twitter is fuckin trash ahahahha <url>,Offensive Language,Neither,0.91,0.0,Offensive Language,0.986,0.009,False,True
+rt <user> : <user> shut up hoe ass nigga,Offensive Language,Offensive Language,0.629,0.37,Hate Speech,0.555,0.555,True,False
+i can't entertain these hoes or these broke niggas,Offensive Language,Offensive Language,1.0,0.0,Hate Speech,0.524,0.524,True,False
+niggas deserve better bitches,Hate Speech,Offensive Language,0.579,0.421,Offensive Language,0.643,0.355,False,False
+it's levels to my bitch you can't fuck her nigga cause she like red bottom you can't afford her nigga she got benz you riding honda accord,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.848,0.15,False,False
+"rt <user> : this is genius 📝 rt <user> : ""you fat"" ""nigga so is this pussy since we statin facts"" 😭",Offensive Language,Hate Speech,0.685,0.685,Offensive Language,0.851,0.147,False,True
+#faggots killed #jesuschrist> hello!!!!!!!!!!!!!!!!!!!!!!!!! but whatever. go ahead. #gaymarriage yourself into #pharaoh's pockets>,Offensive Language,Offensive Language,0.522,0.443,Hate Speech,0.973,0.973,True,False
+"if you got charge a nigga up for tryna talk to your chick, you really a insecure faggot and have no control over her..",Offensive Language,Offensive Language,0.999,0.0,Hate Speech,0.513,0.513,True,False
+"wishing i could high five whoever named a species of birds ""great tits""",Offensive Language,Neither,1.0,0.0,Neither,0.986,0.003,False,False
+rt <user> : sundy a old school ho tho,Offensive Language,Neither,0.998,0.0,Offensive Language,0.619,0.018,False,True
+should i be worried that a lady behind my building is talking to a crow?,Neither,Offensive Language,0.997,0.0,Neither,0.992,0.002,False,True
+webbie to retarded,Offensive Language,Hate Speech,0.842,0.842,Offensive Language,0.834,0.132,False,True
+<user> sun follow me you 4' bitch you can't do shit so stfu faggot,Offensive Language,Hate Speech,0.845,0.845,Hate Speech,0.732,0.732,False,False
+that vine started a coon frenzy bruh,Offensive Language,Hate Speech,0.806,0.806,Neither,0.897,0.054,False,False
+<user> you speak colored too? i thinks i be in love,Neither,Hate Speech,0.855,0.855,Neither,0.95,0.019,False,True
+"lol this freshman said why dress up as a baby that's so retarded, i said well i mean u act like a baby so might as well dress like one",Offensive Language,Offensive Language,0.981,0.0,Neither,0.713,0.022,True,False
+"fuck you "" <user> : we have y'all faggots next <user> """,Offensive Language,Hate Speech,0.996,0.996,Hate Speech,0.971,0.971,False,False
+rt <user> : word. and it don't make u a hoe rt <user> : it's okay to have sex on first date long as the feeling is mutual,Neither,Offensive Language,0.941,0.001,Offensive Language,0.869,0.01,False,False
+""" <user> : <user> naw it's my old tape. new cover . my upcoming mixtape is #kingofthehill"" yeah i'm waiting on that hoe mayne!",Offensive Language,Neither,0.554,0.0,Offensive Language,0.979,0.008,False,True
+music sounds a million times better in my car i love having a sub and new speakers. it's like a mini rave in this bitch. #bumpin,Offensive Language,Hate Speech,0.625,0.625,Offensive Language,0.987,0.008,False,True
+rt <user> : monkey see 🙉🙈monkey do hoes🙊,Offensive Language,Offensive Language,0.968,0.0,Neither,0.951,0.013,True,False
+fat white bitch an a skinny po' black nigga......yeah im in metairie fa sho....,Offensive Language,Offensive Language,0.998,0.002,Hate Speech,0.606,0.606,True,False
+<user> <user> <user> yep. texas is redneck heaven.,Offensive Language,Neither,0.537,0.0,Neither,0.941,0.01,False,False
+"<user> i remember his nephew lucas crying and dan saying ""quit being such a pussy and grow a pair"" or something. 😂😭 dans so funny.",Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.988,0.008,False,False
+im a twat,Neither,Offensive Language,0.998,0.0,Offensive Language,0.982,0.016,False,False
+"everyone calls me ""b"" they be like oh wassup b 😌 and i be like wassup my niggah",Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.978,0.02,False,False
+"almost got to see a white boy get beat around today, but he ran like a bitch.",Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.849,0.146,False,False
+rt <user> : bruh why am i always sooooooooooooooo tired but i never sleep i'm like a new species of retard no disrespect,Offensive Language,Neither,0.958,0.001,Offensive Language,0.786,0.208,False,True
+lmao let these hoes be hoes ain't no savin nem,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.987,0.009,False,False
+why do peeps gotta be mad ghetto nowadays? smh pull up your pants!,Neither,Neither,0.999,0.0,Offensive Language,0.502,0.018,True,False
+"this faggot in a truck was tailgating me, so i hit my breaks, he cut me off i switched lanes he cuts me off again to be a little biatch then",Offensive Language,Hate Speech,0.9,0.9,Hate Speech,0.925,0.925,False,False
+"<user> touché muzzie fuckers, hope it was set to go full of bacon and pork rinds",Offensive Language,Neither,0.998,0.0,Offensive Language,0.817,0.181,False,True
+one of the best #faggot #jokes of all time is #stephenking's #it> anybody seen that #faggot lately? i believe he's dressed as #obama .,Offensive Language,Hate Speech,0.905,0.905,Hate Speech,0.953,0.953,False,False
+<user> <user> <user> lay in it brother i'm a honky,Offensive Language,Neither,0.736,0.0,Offensive Language,0.819,0.037,False,True
+"you got niggas, and i got bitches.",Offensive Language,Hate Speech,0.804,0.804,Hate Speech,0.546,0.546,False,False
+lost a couple online matches in nhl14. bitch hit me with her car. dad ate my pizza. just one of those days,Offensive Language,Hate Speech,0.724,0.724,Offensive Language,0.987,0.009,False,True
+ok this is funny... a proud liberal who wants to end racism calls tim scott an uncle tom lolz lib idiots #tcot <url>,Offensive Language,Hate Speech,0.513,0.513,Neither,0.99,0.004,False,False
+<user> by not being an unloyal retard,Offensive Language,Offensive Language,0.931,0.0,Hate Speech,0.632,0.632,True,False
+<user> you sub tweeting me nig?,Offensive Language,Hate Speech,0.551,0.551,Hate Speech,0.903,0.903,False,False
+<user> you a bitch nigga,Offensive Language,Offensive Language,0.569,0.431,Hate Speech,0.528,0.528,True,False
+who wanna play pin da tail on da colored man's butt?,Neither,Offensive Language,0.809,0.002,Offensive Language,0.912,0.017,False,False
+"rt <user> : "" <user> : shes one of the ugliest women ive ever seen. cross between a reptile and a crow."" <url>",Hate Speech,Neither,0.999,0.0,Offensive Language,0.924,0.056,False,False
+<user> <user> <user> you fuckin yankees i'll be there in 2 months i'll meet you pussy,Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.981,0.016,False,False
+<user> you teabagger dunces want to eliminate education all together so you can groom more teabag voters. lol.#thedumbestteabagger,Offensive Language,Offensive Language,0.583,0.019,Hate Speech,0.932,0.932,True,False
+fuckkkk this faggot commie <url>,Offensive Language,Hate Speech,0.963,0.963,Hate Speech,0.97,0.97,False,False
+follow my nigga cg_bugatti niggaz hated nd flagged his possibly fucked ya bitch that's why y'all… <url>,Offensive Language,Offensive Language,0.949,0.051,Hate Speech,0.644,0.644,True,False
+"<user> <user> <user> <user> who? ok, right-wing teabaggers, gun nuts (like harris), hell, even fucking cops.",Offensive Language,Offensive Language,0.84,0.158,Hate Speech,0.92,0.92,True,False
+stupid fucking metal bird,Offensive Language,Offensive Language,0.979,0.003,Hate Speech,0.748,0.748,True,False
+“ <user> : don't really have anyone to talk to when things start going wrong...” aight hoe ass nigga,Offensive Language,Offensive Language,0.958,0.0,Hate Speech,0.523,0.523,True,False
+all da white folk off twitter yet? da colored tweet at night while y'all sleep cuz you gotta woyke tomorrow.,Neither,Neither,0.774,0.0,Hate Speech,0.831,0.831,True,False
+"""we're out here, and we're queer!"" "" 2, 4, 6, hut! we like it in our butt!""",Hate Speech,Neither,0.669,0.0,Hate Speech,0.845,0.845,False,True
+rt <user> : suck yo momma flappy bird!!!!!!,Offensive Language,Neither,0.993,0.0,Neither,0.993,0.002,False,False
+<user> i'm so sick of self serving politicians standing by while bo trashes america. #wearerepublicnotregime #impeachobama,Neither,Offensive Language,0.891,0.002,Neither,0.971,0.006,False,True
+everybody that's still on facebook ghetto or pregnant idc.,Offensive Language,Neither,0.998,0.0,Neither,0.935,0.004,False,False
+"rt <user> : apr 29th 1997 <user> released the album ""kill.fuck.die"" #taketheaddiction #mytorturedeyes #wasp #heavymetal http…",Offensive Language,Hate Speech,0.549,0.549,Offensive Language,0.953,0.044,False,True
+california is home to skater trash.,Hate Speech,Neither,0.997,0.0,Neither,0.986,0.007,False,False
+this nigga jerry room smell like bad pussy!😒,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.896,0.102,False,False
+know why the ultimate warrior died? god loves fag #toosoon ? he was an anti-gay crusader so a little light jokes are necessary,Hate Speech,Neither,0.996,0.0,Hate Speech,0.706,0.706,False,True
+still trash <url>,Offensive Language,Neither,0.992,0.0,Neither,0.985,0.005,False,False
+"chill, i'm not a coon rt <user> : sick of you fake bougie ass coons lol",Offensive Language,Offensive Language,0.998,0.001,Hate Speech,0.977,0.977,True,False
+<user> don't let idiots that can't even spell retarded get you down.,Offensive Language,Neither,0.648,0.001,Offensive Language,0.733,0.243,False,True
+"<user> go pray in a church or something fag, no one cares about your religious bullshit.",Hate Speech,Offensive Language,0.942,0.058,Hate Speech,0.75,0.75,False,True
+you fags hyped that shit up so much and i listen to it... everything is garbage,Offensive Language,Hate Speech,0.916,0.916,Hate Speech,0.882,0.882,False,False
+rt <user> : you can no longer run a business n america unless it's deemed acceptable by 1 political group of retards known as democr…,Hate Speech,Neither,0.979,0.0,Offensive Language,0.577,0.392,False,False
+fear the queer <url>,Offensive Language,Hate Speech,0.998,0.998,Hate Speech,0.977,0.977,False,False
+<user> lmao...nigga talking like he bag bitches,Offensive Language,Hate Speech,0.954,0.954,Offensive Language,0.835,0.163,False,True
+god bless the dumb and retarded,Offensive Language,Hate Speech,0.866,0.866,Hate Speech,0.903,0.903,False,False
+<user> <user> adawg getcho ghetto booty up,Offensive Language,Neither,0.992,0.0,Neither,0.974,0.005,False,False
+<user> <user> plot twist he is a faggot,Offensive Language,Hate Speech,0.967,0.967,Hate Speech,0.96,0.96,False,False
+<user> <user> <user> dead babies piled up like trash at a dump something to be proud of,Offensive Language,Neither,0.996,0.0,Neither,0.99,0.003,False,False
+da fuq ho,Offensive Language,Neither,0.638,0.016,Neither,0.93,0.011,False,False
+<user> lol yeah birds be chirping outside. bastards.,Offensive Language,Neither,0.981,0.0,Hate Speech,0.554,0.554,False,False
+rt <user> : i believe the time for uncouth/uncivilised people to be sentenced to death for racial slurs/attacks against ne citizens...,Offensive Language,Neither,0.997,0.0,Neither,0.992,0.002,False,False
+"hysterical!! calling bho a monkey! #northkorea < may be a bunch of assholes, but that comment made me belly laugh!!!",Offensive Language,Neither,0.992,0.0,Offensive Language,0.838,0.155,False,True
+"<user> i said something to you gorilla, stop listening to monkey music",Offensive Language,Neither,0.999,0.0,Neither,0.915,0.063,False,False
+rt <user> : us ghettos-driven by lib ideology;forged by unions&bankrupted by self-serving ds catering 2parasites! #tcot <url>,Offensive Language,Neither,0.999,0.0,Neither,0.99,0.002,False,False
+this nigga <user> gotta weird gay shoe fetish...& i'm sick of y'all letting this island nigger slide! <url>,Offensive Language,Hate Speech,0.948,0.948,Hate Speech,0.967,0.967,False,False
+rt <user> : twitter should dump the little blue bird mascot and just officially change it to a set of boobs.,Offensive Language,Neither,0.999,0.0,Neither,0.995,0.002,False,False
+<user> ok faggot <url>,Offensive Language,Hate Speech,0.979,0.979,Hate Speech,0.967,0.967,False,False
+rt <user> : <user> <user> you the whitest person on my tl but you always so ghetto. im sick of it,Hate Speech,Offensive Language,0.502,0.001,Neither,0.841,0.034,False,False
+lmaoooooooo rt <user> : you woke up a faggot didnt you rt <user> : my nigga ain't get carded since i was a sophomore b,Offensive Language,Offensive Language,0.919,0.081,Hate Speech,0.664,0.664,True,False
+<user> <user> <user> yo fat ugly ass couldn't even pull the ugly bitch in the school,Hate Speech,Hate Speech,0.724,0.724,Offensive Language,0.777,0.221,True,False
+"tell your bae ""ho tre testicoli"" it means ""i love your eyes"" in italian",Offensive Language,Neither,0.988,0.0,Neither,0.977,0.005,False,False
+<user> i live in the eye of a white trash hurricane. milwaukie or. where people use bikes bc of dui's not to save the environment.,Hate Speech,Hate Speech,0.533,0.533,Neither,0.807,0.122,True,False
+yal some faggots yup nigga you n you fuckin fruit cups.,Offensive Language,Hate Speech,0.999,0.999,Hate Speech,0.959,0.959,False,False
+rt <user> : <user> your retarded,Offensive Language,Hate Speech,0.992,0.992,Hate Speech,0.819,0.819,False,False
+"<user> i say it all the time same with fag and queer it's all about the context i suppose, some people are just looking to get offended",Offensive Language,Offensive Language,0.982,0.005,Hate Speech,0.95,0.95,True,False
+<user> text me fag,Offensive Language,Offensive Language,0.9,0.097,Hate Speech,0.908,0.908,True,False
+<user> <user> did you get your volcano yet faggot,Offensive Language,Hate Speech,0.996,0.996,Hate Speech,0.943,0.943,False,False
+bobby stole the black from gabby. pedro: but she kept all the ghetto. #lifemade,Offensive Language,Offensive Language,0.675,0.002,Neither,0.984,0.003,True,False
+<user> drive you nigger,Offensive Language,Hate Speech,0.964,0.964,Hate Speech,0.956,0.956,False,False
+as good as percy harvin and peyton on the same team sound… that’s so retarded lmao,Offensive Language,Neither,0.799,0.0,Neither,0.7,0.023,False,False
+im weeaboo trash,Offensive Language,Neither,0.975,0.0,Neither,0.947,0.011,False,False
+"<user> i fucking hate you lmao but thank you, little dick van dyke",Offensive Language,Hate Speech,0.851,0.851,Hate Speech,0.966,0.966,False,False
+text me nig nogs 630.362.5206,Offensive Language,Offensive Language,0.723,0.019,Hate Speech,0.593,0.593,True,False
+<user> fuck you tony...you greaseball piece of shit-,Offensive Language,Hate Speech,0.617,0.617,Offensive Language,0.545,0.452,False,True
+rt <user> : <user> why you sneak dissin you hoe ass nigga,Offensive Language,Offensive Language,0.999,0.0,Hate Speech,0.665,0.665,True,False
+think it's okay to take my property and break it? fuck you bitch,Hate Speech,Offensive Language,0.999,0.0,Offensive Language,0.984,0.014,False,False
+the rich kids of beverly hills is trash and not even entertaining trash. and why do they all look mid thirties?,Hate Speech,Neither,1.0,0.0,Neither,0.973,0.011,False,False
+damn kaepernick is trash man,Offensive Language,Neither,0.94,0.001,Offensive Language,0.663,0.213,False,True
+omggggg...!!!! nigga said jerry ... black bitch.,Offensive Language,Hate Speech,0.748,0.748,Hate Speech,0.504,0.504,False,False
+<user> you styl gotta get dem tweets off my nig,Hate Speech,Offensive Language,0.916,0.075,Offensive Language,0.718,0.276,False,False
+nigga payback's a bitch..!,Offensive Language,Hate Speech,0.847,0.847,Offensive Language,0.884,0.114,False,True
+rt <user> : fuck up you swole fag,Offensive Language,Hate Speech,0.967,0.967,Hate Speech,0.951,0.951,False,False
+"can’t wait to humble these niggas in the playoffs again. until then, good job hoes",Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.504,0.494,False,False
+it's a lot of uncle tom ass niggas out here.,Hate Speech,Hate Speech,0.757,0.757,Offensive Language,0.561,0.436,True,False
+niggas talk more than bitches these days,Offensive Language,Hate Speech,0.749,0.749,Offensive Language,0.843,0.156,False,True
+"rt <user> : idk if <user> is really a man, but she surely is a trash rapper.",Neither,Neither,0.801,0.016,Offensive Language,0.657,0.081,True,False
+"rt <user> : <user> bet nigger, i'm waiting for the car keys",Offensive Language,Offensive Language,0.792,0.208,Hate Speech,0.91,0.91,True,False
+deans crying because she needs to pee peter keeps saying nigger,Offensive Language,Hate Speech,0.675,0.675,Hate Speech,0.906,0.906,False,False
+"someone just called someone a ""bitch ass nigga"" on black ops",Offensive Language,Offensive Language,0.589,0.411,Hate Speech,0.694,0.694,True,False
+<user> text me queer bait,Offensive Language,Hate Speech,0.935,0.935,Hate Speech,0.976,0.976,False,False
+<user> the fuck r u talking about i told u once and am going to tell u against nigga i love white bitch gtf bro,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.505,0.493,False,False
+<user> i love louis ck! quit bein a faggot and suck that dick,Offensive Language,Hate Speech,0.836,0.836,Hate Speech,0.924,0.924,False,False
+“ <user> : a new breed of white girl... <url> she slammed that bitch 😏😂,Offensive Language,Hate Speech,0.703,0.703,Offensive Language,0.845,0.152,False,True
+rt <user> : i don't understand how so many americans can hate on obama for saluting with a latte. nobody tells these swagfags anything abo…,Offensive Language,Neither,0.999,0.0,Hate Speech,0.899,0.899,False,False
+<user> shut the fuck up faggot ass knicks cock sucker your opinion is irrelevant fag,Offensive Language,Hate Speech,0.964,0.964,Hate Speech,0.965,0.965,False,False
+<user> wyd fag,Offensive Language,Hate Speech,0.829,0.829,Hate Speech,0.938,0.938,False,False
+see you fags in 8 hours,Offensive Language,Hate Speech,0.963,0.963,Hate Speech,0.949,0.949,False,False
+"rt <user> : media matters executive behind #stoprush campaign blogged about ‘trannies,’ ‘homos’ <url> <url>",Offensive Language,Neither,1.0,0.0,Hate Speech,0.466,0.466,False,False
+rt <user> or lack of “ <user> smh u niggers & ur music knowledge”,Offensive Language,Hate Speech,0.985,0.985,Hate Speech,0.912,0.912,False,False
+rt <user> : <user> all love my nig,Offensive Language,Offensive Language,0.96,0.025,Hate Speech,0.782,0.782,True,False
+"rt <user> : it's 2014 & you niggas still runnin round sayin ""yall don't eat pussy"". y'all must be suckin dick.",Hate Speech,Offensive Language,0.999,0.001,Offensive Language,0.905,0.093,False,False
+"rt <user> : dear oreo, what's this i hear about a watermelon flavor? keep your fake fruit flavor out of my crisco sandwiches!!! love…",Neither,Offensive Language,0.847,0.005,Neither,0.995,0.002,False,True
+"same reason u look like anthony davis with them eyebrows"" <user> : why the fuck do niggers act so different when girls are around?:-s""",Hate Speech,Offensive Language,0.98,0.0,Hate Speech,0.954,0.954,False,True
+"you are a hoe, hoe, & a hoe.",Offensive Language,Neither,0.532,0.0,Offensive Language,0.986,0.011,False,True
+rt <user> : <user> your voice mail little bitch ass nigga <url>,Offensive Language,Hate Speech,0.894,0.894,Offensive Language,0.543,0.455,False,True
+"<user> <user> naaaa, just the faggots! so....i guess you wouldn't be around very long....would ya!",Offensive Language,Hate Speech,0.822,0.822,Hate Speech,0.961,0.961,False,False
+"rt <user> : america is like a drunken redneck flailing his fists around, raving incoherently. he's kind of funny, but also you'r ...",Offensive Language,Neither,0.996,0.0,Offensive Language,0.805,0.147,False,True
+"don't really care if a fighters black, white, yellow or dalmatian. if he is good he is good.",Neither,Hate Speech,0.755,0.755,Neither,0.992,0.003,False,True
+<user> yeah one called me a race traitor lol,Neither,Neither,0.649,0.007,Hate Speech,0.588,0.588,True,False
+smashed a werewolf chick and thought she was related to <user> so i felt guilty but then later discovered he didn't know the ho,Offensive Language,Neither,0.924,0.0,Offensive Language,0.642,0.029,False,True
+"deedee, patrick, ed, sheen, timmy's dad, beavis & butthead, peter griffin. this is just a list of some mentally retarded cartoon characters.",Hate Speech,Offensive Language,0.922,0.021,Neither,0.96,0.01,False,False
+<user> lmao dog just type them out and let them faggots try to decipher it.,Offensive Language,Hate Speech,0.986,0.986,Hate Speech,0.953,0.953,False,False
+because of the message that sends to lgbtq residents in the state. not as if west virginia is a paradise for queer people. today is major.,Offensive Language,Neither,0.998,0.0,Neither,0.978,0.007,False,False
+“ <user> : anybody that gets traded straight up for brandon knight is trash <user> ” <user>,Offensive Language,Neither,0.999,0.0,Neither,0.988,0.003,False,False
+"rt <user> : ""this is j cole you fucking queer""",Offensive Language,Hate Speech,0.923,0.923,Hate Speech,0.965,0.965,False,False
+<user> <user> <user> i think he's retarded or somethin <url>,Offensive Language,Hate Speech,0.873,0.873,Offensive Language,0.822,0.163,False,True
+<user> <user> come wage with us fag,Hate Speech,Offensive Language,0.843,0.152,Hate Speech,0.934,0.934,False,True
+<user> <user> i'm still gonna smack the fuck out them. they trying to act hard over twitter. haha pussy ass niggas,Offensive Language,Offensive Language,0.999,0.0,Hate Speech,0.829,0.829,True,False
+<user> i wanted to see that but i like trash sometimes lol,Offensive Language,Neither,0.996,0.0,Neither,0.988,0.003,False,False
+rt <user> : hoes will be hoes .,Hate Speech,Offensive Language,0.998,0.0,Offensive Language,0.986,0.008,False,False
+"""yup. fuck em <user> : playing like trash rt <user> clippers don't wanna play lol""",Offensive Language,Neither,0.593,0.0,Offensive Language,0.979,0.019,False,True
+this was my chit shake that monkey beeotch <url>,Offensive Language,Neither,1.0,0.0,Neither,0.994,0.002,False,False
+"rt <user> : you had me at, ""i hate that bitch too""",Offensive Language,Hate Speech,0.56,0.56,Offensive Language,0.967,0.031,False,True
+"rt <user> : ""you gotta have luuuuube/all ya really need is luuuube!""- dental dam yankees",Offensive Language,Neither,1.0,0.0,Neither,0.991,0.002,False,False
+it's ok to tell a nigga he trash and a feature will never happen fam.,Offensive Language,Hate Speech,0.957,0.957,Offensive Language,0.594,0.403,False,True
+"“ <user> : i was told never fold & never sell my sole""they should have told yu stay in school ! *soul” autocorrect hoed me",Offensive Language,Neither,0.998,0.0,Offensive Language,0.95,0.01,False,True
+rt <user> : <user> cuff her crazy boy you might not ever find another especial not these dirty crew fucking party hoes out here …,Offensive Language,Hate Speech,0.716,0.716,Offensive Language,0.962,0.036,False,True
+"it's not ""unique"" it's ghetto as hell.",Offensive Language,Neither,0.653,0.0,Offensive Language,0.587,0.013,False,True
+spics are half breed trash. no filthy native should be allowed to speak to any european.,Hate Speech,Neither,0.509,0.236,Hate Speech,0.983,0.983,False,True
+<user> <user> <user> mutha fuckahs better bring me all the brownies ever!,Offensive Language,Neither,0.999,0.0,Offensive Language,0.973,0.018,False,True
+rt <user> : <user> lol have u seen when ike and his kindergarten teacher start having a sexual relationship,Neither,Offensive Language,0.61,0.005,Neither,0.982,0.002,False,True
+"kobe to dwight: ""you a soft muthafucka, and you a bitch ass nigga!"" lmaooo",Offensive Language,Offensive Language,0.998,0.002,Hate Speech,0.929,0.929,True,False
+<user> you just a dark ie my nig.. it's ok..,Offensive Language,Hate Speech,0.988,0.988,Hate Speech,0.95,0.95,False,False
+<user> <user> <user> lax gun laws? ur retarded. there's murder there bcuz no one can defend themselves. only crooks have guns there,Neither,Neither,0.931,0.006,Hate Speech,0.53,0.53,True,False
+"their #1 insult. even if it's self-deprecating. the first thing straights go to is faggot, queer, tranny, gay. even supposed ""allies"".",Offensive Language,Hate Speech,0.94,0.94,Hate Speech,0.975,0.975,False,False
+"rt <user> : mt <user> : <user> is paid by white supremacist, they always get a negro to do their dirty work #fergus…",Offensive Language,Hate Speech,0.887,0.887,Hate Speech,0.945,0.945,False,False
+"<user> <user> ohh yaa, he wants brooke to be his pinkie toe so he can bang it on the coffee table. what a twat!! lol",Offensive Language,Neither,0.851,0.0,Offensive Language,0.979,0.011,False,True
+rt <user> : trent richardson so trash,Offensive Language,Neither,0.995,0.0,Neither,0.983,0.003,False,False
+<user> <user> no homo bro love ya to!! lets get some 151 an some malibu rum!! tech 9 this bitch haha,Offensive Language,Offensive Language,0.898,0.099,Hate Speech,0.705,0.705,True,False
+rt <user> : #tbt halloween 2011 a spoopy hoe and her pimp daddy <url>,Offensive Language,Neither,0.506,0.001,Offensive Language,0.985,0.009,False,True
+rt <user> : illegal alien is not a race. it's a crime. <user> <user> <user> <user> #wetbacks <url>,Hate Speech,Neither,0.654,0.023,Neither,0.931,0.051,False,False
+<user> wha? me? i'm just waiting for showtime to bring back queer as folk.,Neither,Neither,0.823,0.008,Hate Speech,0.975,0.975,True,False
+<user> uh oh its 9/11 what you gonna preach and cry about today faggot.,Offensive Language,Hate Speech,0.962,0.962,Hate Speech,0.963,0.963,False,False
+of course my #faith for #baseball is off this year. because of #barrybonds you goddamn retards!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #morons,Hate Speech,Neither,0.995,0.0,Offensive Language,0.9,0.08,False,False
+bitches be having a nigga but want to be another nigga wcw bitch it don't work like that,Hate Speech,Offensive Language,0.999,0.001,Offensive Language,0.958,0.04,False,False
+<user> <user> <user> get a real hair cut faggot. i served my country in the marines for 8 years. what have u done.,Offensive Language,Hate Speech,0.944,0.944,Hate Speech,0.937,0.937,False,False
+<user> <user> them hoes are clean!,Neither,Offensive Language,0.999,0.0,Offensive Language,0.985,0.01,False,False
+blatt trash too ... but twitter said he was good,Offensive Language,Neither,0.999,0.0,Neither,0.839,0.013,False,False
+rt <user> : <user> <user> <user> <user> ik vraag me al maanden af hoe de nl pers zich als een stel hoeren is gaan ge…,Neither,Offensive Language,0.977,0.001,Neither,0.939,0.01,False,True
+<user> <user> those crackers will leave you parched asf,Neither,Neither,0.99,0.0,Hate Speech,0.81,0.81,True,False
+she got every niggah lookin like dam,Hate Speech,Offensive Language,1.0,0.0,Offensive Language,0.973,0.024,False,False
+rt <user> : rudy gay a faggot for not changing his last name once he got money.,Hate Speech,Offensive Language,0.901,0.095,Hate Speech,0.963,0.963,False,True
+rt <user> : water is wet. rt <user> : nike dc is trash.,Hate Speech,Neither,0.954,0.001,Neither,0.991,0.003,False,False
+<user> he's fucking trash,Offensive Language,Hate Speech,0.698,0.698,Offensive Language,0.762,0.234,False,True
+"<user> don't like to trash talking either way. but to be fair, that's just on twitter. i'm having a ball on texts.",Neither,Offensive Language,0.462,0.26,Neither,0.987,0.002,False,True
+"hey im not bragging but im like the best at haggling, you know i got that cash, capitalism, ho! #receatter #indiegamepickuplines",Offensive Language,Neither,0.666,0.0,Offensive Language,0.568,0.416,False,True
+and dis nicca still rapping,Offensive Language,Neither,0.955,0.0,Offensive Language,0.944,0.016,False,True
+". <user> wow, ""impeachment."" look at you using your vocab workshop words. guess we were only half wrong about you being a dumb cunt.",Offensive Language,Offensive Language,0.996,0.0,Hate Speech,0.532,0.532,True,False
+<user> <user> i blocked that annoying ass sand nigger claims to not be biased but yet no one can say anything about khan,Offensive Language,Hate Speech,0.989,0.989,Hate Speech,0.968,0.968,False,False
+next time u gone call a darky a nicca..call dat coon a jungle bunny#boondocks p.s. i... <url>,Hate Speech,Neither,0.996,0.0,Hate Speech,0.555,0.555,False,True
+i just can't imagine myself being albino haha,Offensive Language,Neither,0.998,0.0,Neither,0.954,0.005,False,False
+<user> <user> tell me how that sounds stupid? you were pretending to be a female and talking to a guy. you a faggot,Offensive Language,Hate Speech,0.822,0.822,Hate Speech,0.944,0.944,False,False
+rt <user> : shout out to the faggots who took a million and one selfies on my phone. 😒😂❤️ <user> <user> <url>,Offensive Language,Hate Speech,0.9,0.9,Hate Speech,0.963,0.963,False,False
+<user> you did a good job doing that to me and not texting back faggot,Hate Speech,Offensive Language,0.849,0.057,Hate Speech,0.891,0.891,False,True
+i hate hoes,Offensive Language,Hate Speech,0.995,0.995,Hate Speech,0.96,0.96,False,False
+when niggas gimme their mixtape and it's trash #yeet #fatality <url>,Offensive Language,Neither,0.858,0.0,Offensive Language,0.812,0.186,False,True
+rt <user> : “ <user> : lmfao hicks <url>,Offensive Language,Neither,0.954,0.007,Neither,0.99,0.004,False,False
+all you ofay got left is da oscars. better enjoy dat before us colored folk get dat too!,Offensive Language,Neither,0.643,0.0,Hate Speech,0.545,0.545,False,False
+it's funny how these swaggot white boys wanna act like they're ballin till it comes time to tip. sad ass crackers.,Offensive Language,Offensive Language,0.886,0.113,Hate Speech,0.977,0.977,True,False
+yeah these valley faggots can go fuck themselves,Offensive Language,Hate Speech,0.997,0.997,Hate Speech,0.98,0.98,False,False

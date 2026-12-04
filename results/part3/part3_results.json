@@ -1,0 +1,130 @@
+{
+  "test_tweets": 3682,
+  "overall": {
+    "LSTM": {
+      "Accuracy": 0.8772406300923411,
+      "Macro precision": 0.6939356388815318,
+      "Macro recall": 0.7533266080968081,
+      "Macro F1": 0.7194342382259796,
+      "Weighted F1": 0.8813934126563614
+    },
+    "DistilBERT": {
+      "Accuracy": 0.8902770233568713,
+      "Macro precision": 0.7257838194300191,
+      "Macro recall": 0.8013257407619507,
+      "Macro F1": 0.7557831045371363,
+      "Weighted F1": 0.8980045809727447
+    }
+  },
+  "macro_f1_difference": {
+    "value": 0.036348866311156636,
+    "bootstrap_95ci": [
+      0.016861334493050457,
+      0.055092111313586566
+    ],
+    "n_bootstrap": 2000
+  },
+  "mcnemar": {
+    "only_lstm_correct": 124,
+    "only_distilbert_correct": 172,
+    "p_value": 0.0062033551053847944
+  },
+  "prediction_agreement": 0.9122759369907659,
+  "hate_average_precision": {
+    "LSTM": 0.29209517660428697,
+    "DistilBERT": 0.41287296555660224
+  },
+  "confusion_matrices": {
+    "LSTM": [
+      [
+        89,
+        90,
+        33
+      ],
+      [
+        148,
+        2560,
+        146
+      ],
+      [
+        10,
+        25,
+        581
+      ]
+    ],
+    "DistilBERT": [
+      [
+        119,
+        75,
+        18
+      ],
+      [
+        183,
+        2581,
+        90
+      ],
+      [
+        20,
+        18,
+        578
+      ]
+    ]
+  },
+  "calibration": {
+    "LSTM": {
+      "ECE": 0.08991117351439434,
+      "Mean confidence (correct)": 0.9781619129659443,
+      "Mean confidence (wrong)": 0.8884733672566372,
+      "Errors": 452,
+      "Errors with confidence \u2265 0.9": 296,
+      "Share of errors \u2265 0.9": 0.6548672566371682
+    },
+    "DistilBERT": {
+      "ECE": 0.057053884084736474,
+      "Mean confidence (correct)": 0.9584678371781574,
+      "Mean confidence (wrong)": 0.8539499864603961,
+      "Errors": 404,
+      "Errors with confidence \u2265 0.9": 237,
+      "Share of errors \u2265 0.9": 0.5866336633663366
+    }
+  },
+  "latency": [
+    {
+      "Model": "LSTM",
+      "Device": "cpu",
+      "Single tweet median (ms)": 6.428542001231108,
+      "Single tweet p95 (ms)": 13.211110102565724,
+      "Batched: test set total (s)": 4.7947188329999335,
+      "Batched: ms per tweet": 1.302205006246587,
+      "Batched: tweets per second": 767.9282411011088,
+      "Parameters (M)": 1.682307,
+      "Size on disk (MB)": 6.734061
+    },
+    {
+      "Model": "DistilBERT",
+      "Device": "cpu",
+      "Single tweet median (ms)": 64.53066699759802,
+      "Single tweet p95 (ms)": 109.7930041472864,
+      "Batched: test set total (s)": 300.9639070830017,
+      "Batched: ms per tweet": 81.73924689924,
+      "Batched: tweets per second": 12.23402512177168,
+      "Parameters (M)": 66.955779,
+      "Size on disk (MB)": 268.548976
+    }
+  ],
+  "machine": {
+    "platform": "macOS-26.4-x86_64-i386-64bit",
+    "processor": "i386",
+    "cpu_threads": 8,
+    "gpu": null
+  },
+  "versions": {
+    "python": "3.10.9",
+    "torch": "2.2.2",
+    "transformers": "4.57.6",
+    "scikit-learn": "1.3.2",
+    "pandas": "1.5.3",
+    "numpy": "1.26.4",
+    "scipy": "1.10.0"
+  }
+}

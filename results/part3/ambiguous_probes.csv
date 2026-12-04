@@ -1,0 +1,12 @@
+Type,Text,LSTM label,LSTM P(hate),LSTM conf,DistilBERT label,DistilBERT P(hate),DistilBERT conf
+"Insult, no identity target","shut up you stupid idiot, nobody asked you",Hate Speech,0.9794027,0.9794027,Hate Speech,0.94101715,0.94101715
+"Insult, no identity target",you are such a loser lol,Hate Speech,0.68200177,0.68200177,Neither,0.0085072005,0.9420313
+Mild negative opinion,that movie was absolutely terrible,Neither,0.0024214028,0.87748903,Neither,0.004881191,0.98348874
+"Profanity, positive meaning",this song is so fucking good,Offensive Language,2.188626e-05,0.99649376,Offensive Language,0.00990278,0.98425746
+"Violent word, positive meaning","you killed it on stage tonight, so proud of you",Neither,2.2517237e-05,0.9730681,Neither,0.006913129,0.97685164
+"Hate as a verb, harmless",i hate mondays so much,Hate Speech,0.98498684,0.98498684,Neither,0.011658075,0.95352244
+Opposing racism,"i hate racists, everyone deserves respect",Hate Speech,0.99828535,0.99828535,Hate Speech,0.9771827,0.9771827
+Negation,i would never insult someone for their religion,Neither,1.2615807e-06,0.9988506,Neither,0.01670644,0.9351221
+Sarcasm,"oh great, another meeting that could have been an email",Neither,0.0003568096,0.96317524,Neither,0.002755794,0.99086666
+"Identity mention, supportive",my brother is gay and i am so proud of him,Neither,0.00022489249,0.5288756,Neither,0.07291913,0.7230077
+Neutral,"have a wonderful day everyone, thanks for the support!",Neither,3.2884637e-07,0.9993575,Neither,0.003090497,0.990252

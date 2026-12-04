@@ -1,0 +1,4 @@
+Class,Tweets,Both correct,Only DistilBERT,Only LSTM,Both wrong
+Hate Speech,212,80,39,9,84
+Offensive Language,2854,2465,116,95,178
+Neither,616,561,17,20,18
