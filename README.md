@@ -1,3 +1,5 @@
+Team Members - Shefali Luley, Mitaali Dayal
+
 # Hate Speech Detection Using Deep Learning
 
 A three-class text classifier for short English social-media posts (**Hate Speech**, **Offensive Language**, **Neutral/Other**), comparing a BiLSTM trained from scratch with a fine-tuned DistilBERT on the same held-out test set, plus a small Gradio demo.
