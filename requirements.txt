@@ -1,0 +1,16 @@
+# Tested together in a clean Python 3.11 environment (macOS arm64) on 2026-12-06:
+# `pytest` (55 tests) passes and the app loads both trained models and reproduces
+# their saved test predictions. Install with: pip install -r requirements.txt
+#
+# The notebooks were run on Google Colab with Colab's preinstalled (newer) versions;
+# see DECISIONS.md.
+torch==2.5.1
+transformers==4.46.3
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+gradio==5.9.1
+matplotlib==3.9.4
+seaborn==0.13.2
+pytest==8.3.4

@@ -1,0 +1,21 @@
+===== lstm =====
+                    precision    recall  f1-score   support
+
+       Hate Speech      0.360     0.420     0.388       212
+Offensive Language      0.957     0.897     0.926      2854
+     Neutral/Other      0.764     0.943     0.844       616
+
+          accuracy                          0.877      3682
+         macro avg      0.694     0.753     0.719      3682
+      weighted avg      0.890     0.877     0.881      3682
+
+===== distilbert =====
+                    precision    recall  f1-score   support
+
+       Hate Speech      0.370     0.561     0.446       212
+Offensive Language      0.965     0.904     0.934      2854
+     Neutral/Other      0.843     0.938     0.888       616
+
+          accuracy                          0.890      3682
+         macro avg      0.726     0.801     0.756      3682
+      weighted avg      0.910     0.890     0.898      3682

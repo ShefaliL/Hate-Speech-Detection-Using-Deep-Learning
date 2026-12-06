@@ -1,4 +1,11 @@
 artifacts/
-.DS_Store
-.ipynb_checkpoints/
+data/
+.venv/
+venv/
+.gradio/
+.pytest_cache/
 __pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+hf_space/
